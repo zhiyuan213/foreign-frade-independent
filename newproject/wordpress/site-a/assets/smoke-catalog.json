@@ -1,0 +1,578 @@
+{
+ "brand": "OZKAMA",
+ "tagline": "Australian cigarette cartons at honest prices. Free delivery across Australia.",
+ "currency": "AUD",
+ "whatsapp": "61404670971",
+ "supportHours": "7:00 AM–4:00 PM",
+ "shippingFlat": 15.0,
+ "freeShippingOver": 0,
+ "bulkQty": 5,
+ "bulkPercent": 5,
+ "source": "smoke/assets/catalog.json (OZ Smoke Direct / ozsmokedirect.com)",
+ "categories": [
+  "All Products",
+  "Manchester",
+  "Marlboro",
+  "ESSE",
+  "Double Happiness",
+  "Dunhill",
+  "JPS",
+  "Winfield",
+  "MAC",
+  "Davidoff",
+  "Oscar",
+  "Kent",
+  "Benson & Hedges",
+  "ZhongNanHai",
+  "Euro",
+  "Lambert & Butler"
+ ],
+ "products": [
+  {
+   "id": 7345000,
+   "sku": "14424832",
+   "name": "JPS Classic - Original - king - size - ( A Carton - 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "JPS"
+   ],
+   "images": [
+    "assets/images/smoke/7345000-0.webp",
+    "assets/images/smoke/7345000-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7345000"
+  },
+  {
+   "id": 7680804,
+   "sku": "14424950",
+   "name": "Winfield Original Classic - kingsize (A Carton 10x20s)",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Winfield"
+   ],
+   "images": [
+    "assets/images/smoke/7680804-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7680804"
+  },
+  {
+   "id": 7239690,
+   "sku": "14424945",
+   "name": "Double Happiness Soft Official 囍 - king size ( A Carton 10x20s )",
+   "price": 120.0,
+   "categories": [
+    "Cigarette",
+    "Double Happiness"
+   ],
+   "images": [
+    "assets/images/smoke/7239690-0.webp",
+    "assets/images/smoke/7239690-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239690"
+  },
+  {
+   "id": 7339399,
+   "sku": "14424954",
+   "name": "MAC Cool Blast - super slim ( A Carton 10x20 s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "MAC"
+   ],
+   "images": [
+    "assets/images/smoke/7339399-0.webp",
+    "assets/images/smoke/7339399-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7339399"
+  },
+  {
+   "id": 7239691,
+   "sku": "14410589",
+   "name": "Manchester sapphire blue (1 Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7239691-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239691"
+  },
+  {
+   "id": 7239692,
+   "sku": "14410586",
+   "name": "Davidoff Gold",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Davidoff"
+   ],
+   "images": [
+    "assets/images/smoke/7239692-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239692"
+  },
+  {
+   "id": 7341325,
+   "sku": "14410583",
+   "name": "Manchester UK Lights - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7341325-0.webp",
+    "assets/images/smoke/7341325-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7341325"
+  },
+  {
+   "id": 7239693,
+   "sku": "14424834",
+   "name": "Marlboro Gold Original - Switzerland ( A Carton 10x20)",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7239693-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239693"
+  },
+  {
+   "id": 7239695,
+   "sku": "14410565",
+   "name": "Oscar Ice Cold 3mg - Super Slim ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Oscar"
+   ],
+   "images": [
+    "assets/images/smoke/7239695-0.webp",
+    "assets/images/smoke/7239695-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239695"
+  },
+  {
+   "id": 7239696,
+   "sku": "14410564",
+   "name": "Kent Switch - Vietnamese - King Size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Kent"
+   ],
+   "images": [
+    "assets/images/smoke/7239696-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239696"
+  },
+  {
+   "id": 7341073,
+   "sku": "14410571",
+   "name": "Manchester Royal Red - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7341073-0.webp",
+    "assets/images/smoke/7341073-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7341073"
+  },
+  {
+   "id": 7239697,
+   "sku": "14410590",
+   "name": "Benson & Hedges Special Filter 10mg - king size ( A Carton 10x20s)",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Benson & Hedges"
+   ],
+   "images": [
+    "assets/images/smoke/7239697-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239697"
+  },
+  {
+   "id": 7239698,
+   "sku": "14526005",
+   "name": "Dunhill Blue Light 6mg - king size ( A Carton 10x20s )",
+   "price": 149.0,
+   "categories": [
+    "Cigarette",
+    "Dunhill"
+   ],
+   "images": [
+    "assets/images/smoke/7239698-0.webp",
+    "assets/images/smoke/7239698-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7239698"
+  },
+  {
+   "id": 7239699,
+   "sku": "14410561",
+   "name": "ZhongNanHai 8mg - Official - king size (A Carton 10x20s )",
+   "price": 180.0,
+   "categories": [
+    "Cigarette",
+    "ZhongNanHai"
+   ],
+   "images": [
+    "assets/images/smoke/7239699-0.webp",
+    "assets/images/smoke/7239699-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7239699"
+  },
+  {
+   "id": 7339288,
+   "sku": "14410567",
+   "name": "Marlboro Ice Blast - king size ( A Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7339288-0.webp",
+    "assets/images/smoke/7339288-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339288"
+  },
+  {
+   "id": 7339557,
+   "sku": "14410573",
+   "name": "Euro Red - *Graphic - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Euro"
+   ],
+   "images": [
+    "assets/images/smoke/7339557-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339557"
+  },
+  {
+   "id": 7341360,
+   "sku": "14410576",
+   "name": "ESSE Menthol - super slim ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "ESSE"
+   ],
+   "images": [
+    "assets/images/smoke/7341360-0.webp",
+    "assets/images/smoke/7341360-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7341360"
+  },
+  {
+   "id": 7341361,
+   "sku": "14410579",
+   "name": "ESSE - Lights - super - slim ( A - Carton - 10x20s - )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "ESSE"
+   ],
+   "images": [
+    "assets/images/smoke/7341361-0.webp",
+    "assets/images/smoke/7341361-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7341361"
+  },
+  {
+   "id": 7339580,
+   "sku": "14410584",
+   "name": "Manchester Double Drive ( A Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7339580-0.webp",
+    "assets/images/smoke/7339580-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339580"
+  },
+  {
+   "id": 7339581,
+   "sku": "14410574",
+   "name": "Manchester sapphire blue - *Graphic - king size (1 Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7339581-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339581"
+  },
+  {
+   "id": 7339582,
+   "sku": "14410572",
+   "name": "Manchester Special Edition US Blue - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7339582-0.webp",
+    "assets/images/smoke/7339582-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339582"
+  },
+  {
+   "id": 7341405,
+   "sku": "14410588",
+   "name": "ESSE Change Ice Blast - super slim ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "ESSE"
+   ],
+   "images": [
+    "assets/images/smoke/7341405-0.webp",
+    "assets/images/smoke/7341405-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7341405"
+  },
+  {
+   "id": 7341160,
+   "sku": "14410575",
+   "name": "Manchester Reserve - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7341160-0.webp",
+    "assets/images/smoke/7341160-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7341160"
+  },
+  {
+   "id": 7345001,
+   "sku": "14410569",
+   "name": "Manchester Green Crush - king size ( A Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7345001-0.webp",
+    "assets/images/smoke/7345001-1.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7345001"
+  },
+  {
+   "id": 7339171,
+   "sku": "14410562",
+   "name": "Dunhill Red 10mg - king size ( A Carton 10x200s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Dunhill"
+   ],
+   "images": [
+    "assets/images/smoke/7339171-0.webp",
+    "assets/images/smoke/7339171-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339171"
+  },
+  {
+   "id": 7341484,
+   "sku": "14410570",
+   "name": "ESSE Change Double - super slim ( A Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "ESSE"
+   ],
+   "images": [
+    "assets/images/smoke/7341484-0.webp",
+    "assets/images/smoke/7341484-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7341484"
+  },
+  {
+   "id": 7340995,
+   "sku": "14410581",
+   "name": "Marlboro Gold US - king size ( A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7340995-0.webp",
+    "assets/images/smoke/7340995-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7340995"
+  },
+  {
+   "id": 7341252,
+   "sku": "14526002",
+   "name": "Marlboro Double Burst - king size ( A Carton 10x20s )",
+   "price": 150.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7341252-0.webp",
+    "assets/images/smoke/7341252-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7341252"
+  },
+  {
+   "id": 7339475,
+   "sku": "14410563",
+   "name": "Manchester Red UK ( A Carton 10x20 s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7339475-0.webp",
+    "assets/images/smoke/7339475-1.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7339475"
+  },
+  {
+   "id": 7744472,
+   "sku": "14526037",
+   "name": "Double Happiness Hard Packaging Official 囍 - king size ( A Carton 10x20s )",
+   "price": 148.0,
+   "categories": [
+    "Cigarette",
+    "Double Happiness"
+   ],
+   "images": [
+    "assets/images/smoke/7744472-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7744472"
+  },
+  {
+   "id": 7744474,
+   "sku": "14526042",
+   "name": "Lambert & Butler Original Silver ( A Carton 10x20s)",
+   "price": 120.0,
+   "categories": [
+    "Cigarette",
+    "Lambert & Butler"
+   ],
+   "images": [
+    "assets/images/smoke/7744474-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7744474"
+  },
+  {
+   "id": 7664120,
+   "sku": "14410555",
+   "name": "Marlboro Red An American Icon Since 1924(A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7664120-0.webp"
+   ],
+   "bestSeller": true,
+   "slug": "p-7664120"
+  },
+  {
+   "id": 7664122,
+   "sku": "14410558",
+   "name": "Marlboro Red (Swiss Edition) Smooth Taste. Bold Spirit.(A Carton 10x20s )",
+   "price": 130.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7664122-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7664122"
+  },
+  {
+   "id": 7664123,
+   "sku": "14410566",
+   "name": "Manchester Blue Crush Smooth Taste. Bold Spirit.(A Carton 10x20s )",
+   "price": 140.0,
+   "categories": [
+    "Cigarette",
+    "Manchester"
+   ],
+   "images": [
+    "assets/images/smoke/7664123-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7664123"
+  },
+  {
+   "id": 7664125,
+   "sku": "14410559",
+   "name": "Marlboro Purple Burst Smooth Taste (A Carton 10x20s )",
+   "price": 150.0,
+   "categories": [
+    "Cigarette",
+    "Marlboro"
+   ],
+   "images": [
+    "assets/images/smoke/7664125-0.webp"
+   ],
+   "bestSeller": false,
+   "slug": "p-7664125"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "traffic-router",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "pnpm -r test && pnpm test:e2e",
+    "test:e2e": "vitest run tests/e2e",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.10",
+    "typescript": "5.4.5",
+    "vitest": "0.34.6"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

@@ -1,0 +1,850 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: zh_CN\nPlural-Forms: nplurals=1; plural=0;\n"
+
+#: template-parts/contact-dock.php
+msgid "\" title=\""
+msgstr ""
+
+#: inc/i18n.php
+msgid "%s: please check the information entered."
+msgstr "%s：请检查填写的信息。"
+
+#: inc/i18n.php
+msgid "%s: please complete this required field."
+msgstr "%s：请填写此必填字段。"
+
+#: single-product.php
+msgid "4.2 out of 5"
+msgstr ""
+
+#: template-parts/sk-trust.php
+msgid "A clear and secure ordering experience"
+msgstr ""
+
+#: template-parts/sk-shell-open.php
+msgid "AU cigarettes & tobacco"
+msgstr ""
+
+#: single-product.php
+msgid "AU tracked delivery"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "AU tracked delivery guide"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "About"
+msgstr ""
+
+#: template-parts/sk-footer.php template-parts/sk-shell-open.php
+msgid "About us"
+msgstr "关于我们"
+
+#: single-product.php
+msgid "Add to basket"
+msgstr ""
+
+#: inc/i18n.php
+msgid "Add to cart · %s"
+msgstr "加入购物车 · %s"
+
+#: inc/i18n.php
+msgid "Added to cart"
+msgstr "已加入购物车"
+
+#: template-parts/sk-hero.php
+msgid "Adults 18+ only"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Age & legal notice"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Australian Cigarettes"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Australian online orders with tracked delivery, clear order updates and customer support. Adults 18+ only. Smoking harms your health."
+msgstr ""
+
+#: inc/i18n.php
+msgid "Available payment methods"
+msgstr "可用付款方式"
+
+#: functions.php
+msgid "BEST VALUE"
+msgstr ""
+
+#: single-product.php
+msgid "Back to Best Sellers"
+msgstr ""
+
+#: index.php
+msgid "Back to shop"
+msgstr "返回商店"
+
+#: functions.php
+msgid "Better value, stay ready"
+msgstr ""
+
+#: single-product.php
+msgid "Breadcrumb"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Browse both collections on this store."
+msgstr ""
+
+#: template-parts/sk-goods.php
+msgid "Browse products"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Browse shipping labels"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Browse the collection"
+msgstr ""
+
+#: inc/i18n.php single-product.php
+msgid "Buy now"
+msgstr "立即购买"
+
+#: template-parts/community-experiences.php
+msgid "CUSTOMER REVIEWS"
+msgstr ""
+
+#: header.php template-parts/sk-shell-open.php
+msgid "Cart"
+msgstr "购物车"
+
+#: single-product.php
+msgid "Carton bundles"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Cartons and multi-pack buying guide"
+msgstr ""
+
+#: template-parts/sk-goods.php
+msgid "Cartons and tobacco listed with clear AUD pricing, discreet packaging and tracked Australian delivery."
+msgstr ""
+
+#: template-parts/contact-dock.php
+msgid "Chat on WhatsApp"
+msgstr "通过 WhatsApp 咨询"
+
+#: single-product.php
+msgid "Check the product title, main image and selected carton quantity on this page before checkout."
+msgstr ""
+
+#: inc/i18n.php
+msgid "Checkout"
+msgstr "结账"
+
+#: single-product.php
+msgid "Choose a bundle"
+msgstr ""
+
+#: single-product.php
+msgid "Choose your carton bundle"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Cigarette cartons and tobacco, listed in AUD with discreet packaging and tracked delivery across Australia."
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Cigarettes vs hand rolling tobacco"
+msgstr ""
+
+#: inc/i18n.php
+msgid "Close cart"
+msgstr "关闭购物车"
+
+#: template-parts/shipping-labels.php
+msgid "Close enlarged image"
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Close photo"
+msgstr ""
+
+#: template-parts/sk-age-gate.php
+msgid "Confirm your age"
+msgstr ""
+
+#: header.php template-parts/sk-shell-open.php
+msgid "Contact"
+msgstr "联系"
+
+#: template-parts/contact-dock.php template-parts/sk-story.php
+msgid "Contact support"
+msgstr "联系支持"
+
+#: footer.php template-parts/sk-footer.php
+msgid "Contact us"
+msgstr "联系我们"
+
+#: inc/i18n.php single-product.php
+msgid "Continue shopping"
+msgstr "继续购物"
+
+#: inc/i18n.php
+msgid "Could not update your cart. Please try again."
+msgstr "无法更新购物车，请重试。"
+
+#: template-parts/sk-guides.php
+msgid "Credit card and PayPal payment guide"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Customer care"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "Customer feedback"
+msgstr ""
+
+#: template-parts/community-experiences.php template-parts/sk-footer.php template-parts/sk-shell-open.php
+msgid "Customer reviews"
+msgstr ""
+
+#: inc/i18n.php single-product.php
+msgid "Decrease quantity"
+msgstr "减少数量"
+
+#: template-parts/sk-shell-open.php
+msgid "Delivery & payment"
+msgstr "配送与付款"
+
+#: template-parts/sk-guides.php
+msgid "Delivery across Australia with tracking where available."
+msgstr ""
+
+#: single-product.php
+msgid "Delivery and order support"
+msgstr ""
+
+#: single-product.php
+msgid "Detail"
+msgstr ""
+
+#: single-product.php
+msgid "Discreet packaging"
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Dispatch photo viewer"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "EXPRESS POST"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Email address"
+msgstr ""
+
+#: template-parts/contact-dock.php template-parts/sk-footer.php
+msgid "Email support"
+msgstr "邮件支持"
+
+#: template-parts/sk-trust.php
+msgid "Encrypted checkout with the store payment options shown at cart."
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Enlarged shipping label"
+msgstr ""
+
+#: functions.php
+msgid "Enter the international dialling code, for example +61 4xx xxx xxx. Leave blank to hide WhatsApp."
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "FAQs"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Free AU tracked delivery"
+msgstr ""
+
+#: single-product.php
+msgid "Free delivery"
+msgstr ""
+
+#: template-parts/sk-trust.php
+msgid "Free delivery across Australia. Orders ship with tracking where available."
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Free delivery nationwide"
+msgstr ""
+
+#: functions.php
+msgid "Free shipping"
+msgstr "免运费"
+
+#: single-product.php
+msgid "Free tracked delivery across Australia."
+msgstr ""
+
+#: single-product.php
+msgid "Frequently asked questions"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Get availability notices, product updates and store news."
+msgstr ""
+
+#: single-product.php
+msgid "Guaranteed safe checkout"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Guides & advice"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Guides and advice"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Hand rolling tobacco buying guide"
+msgstr ""
+
+#: single-product.php template-parts/sk-shell-open.php
+msgid "Home"
+msgstr "首页"
+
+#: template-parts/sk-guides.php
+msgid "How Australian dispatch and free delivery work."
+msgstr ""
+
+#: single-product.php
+msgid "How many packs are in one carton?"
+msgstr ""
+
+#: template-parts/sk-age-gate.php
+msgid "I am 18 or older"
+msgstr ""
+
+#: inc/i18n.php single-product.php
+msgid "Increase quantity"
+msgstr "增加数量"
+
+#: single-product.php template-parts/sk-reviews.php
+msgid "Independent customer feedback"
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "Individual results vary. These are personal experiences, not medical advice or a guarantee of outcomes."
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "James · NSW"
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "Kamagra Oral Jelly — including the mixed takes."
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Legal"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Legal & policies"
+msgstr ""
+
+#: page-ka.php
+msgid "Loading our store…"
+msgstr "正在加载商店…"
+
+#: functions.php
+msgid "Lowest price per box"
+msgstr ""
+
+#: functions.php
+msgid "MOST POPULAR"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "Mark · QLD"
+msgstr ""
+
+#: single-product.php
+msgid "More from this store"
+msgstr ""
+
+#: template-parts/sk-shell-open.php
+msgid "More links"
+msgstr "更多链接"
+
+#: single-product.php
+msgid "Multi-buy prices based on the current single-carton price."
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Next dispatches"
+msgstr ""
+
+#: single-product.php
+msgid "Next image"
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "Next reviews"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Next shipping labels"
+msgstr ""
+
+#: template-parts/sk-goods.php
+msgid "No products in this collection yet."
+msgstr ""
+
+#: template-parts/sk-story.php
+msgid "No walk-in sales. Support is online during published hours. Smoking harms your health. 18+ only."
+msgstr ""
+
+#: header.php
+msgid "OZKAMA · Sydney"
+msgstr ""
+
+#: single-product.php
+msgid "One carton is listed as"
+msgstr ""
+
+#: functions.php inc/i18n.php
+msgid "Online payments are not available yet. Please contact our team."
+msgstr "在线付款暂不可用，请联系我们。"
+
+#: functions.php
+msgid "Online payments are not yet available. Please contact %s before placing an order. Nothing has been charged."
+msgstr "在线付款暂不可用。下单前请联系 %s，尚未扣款。"
+
+#: inc/i18n.php
+msgid "Online payments are not yet available. Your cart is saved for this browser."
+msgstr "在线付款暂不可用，购物车已保存在此浏览器。"
+
+#: functions.php
+msgid "Online payments coming soon"
+msgstr "在线付款即将开放"
+
+#: inc/i18n.php
+msgid "Open cart"
+msgstr "打开购物车"
+
+#: single-product.php
+msgid "Order information"
+msgstr ""
+
+#: functions.php
+msgid "Order summary"
+msgstr "订单摘要"
+
+#: inc/i18n.php
+msgid "Order total"
+msgstr "订单总额"
+
+#: single-product.php
+msgid "Order with confidence"
+msgstr ""
+
+#: template-parts/sk-story.php
+msgid "Our Australian store story"
+msgstr ""
+
+#: template-parts/sk-story.php
+msgid "Our story"
+msgstr ""
+
+#: single-product.php
+msgid "Pack and carton format"
+msgstr ""
+
+#: index.php
+msgid "Page not found"
+msgstr "页面未找到"
+
+#: template-parts/shipping-labels.php
+msgid "Personal details, parcel weights and surrounding products are obscured for privacy."
+msgstr ""
+
+#: single-product.php
+msgid "Plain outer carton — no product names outside."
+msgstr ""
+
+#: template-parts/sk-trust.php
+msgid "Plain outer packaging with no product names or branding."
+msgstr ""
+
+#: template-parts/sk-trust.php
+msgid "Plain, discreet packaging"
+msgstr ""
+
+#: page-ka.php
+msgid "Please enable JavaScript to browse our interactive homepage, or"
+msgstr ""
+
+#: inc/i18n.php
+msgid "Please read and accept the terms and conditions before placing your order."
+msgstr "请先阅读并接受条款，然后提交订单。"
+
+#: inc/i18n.php
+msgid "Please try again."
+msgstr "请重试。"
+
+#: inc/i18n.php
+msgid "Please wait…"
+msgstr "请稍候…"
+
+#: template-parts/sk-dispatches.php
+msgid "Previous dispatches"
+msgstr ""
+
+#: single-product.php
+msgid "Previous image"
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "Previous reviews"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Previous shipping labels"
+msgstr ""
+
+#: header.php
+msgid "Prices in AUD"
+msgstr "价格以澳元计价"
+
+#: header.php template-parts/sk-shell-open.php
+msgid "Primary"
+msgstr "主导航"
+
+#: footer.php
+msgid "Privacy"
+msgstr "隐私政策"
+
+#: template-parts/sk-footer.php
+msgid "Privacy policy"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "Priya · VIC"
+msgstr ""
+
+#: template-parts/sk-goods.php
+msgid "Product collections"
+msgstr ""
+
+#: single-product.php
+msgid "Product information"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Product information, secure checkout and tracked Australian delivery for adult customers."
+msgstr ""
+
+#: inc/i18n.php single-product.php
+msgid "Quantity"
+msgstr "数量"
+
+#: inc/i18n.php
+msgid "Quantity must be between 1 and 20."
+msgstr "数量必须在 1 到 20 之间。"
+
+#: template-parts/sk-reviews.php
+msgid "Read genuine ordering, delivery and customer-service experiences from adult Australian buyers."
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Read more"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "Read reviews"
+msgstr ""
+
+#: single-product.php
+msgid "Read reviews →"
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "Real feedback from people who’ve used"
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Real orders, privacy protected"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Real stock · Local dispatch"
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Recent Australian dispatches"
+msgstr ""
+
+#: template-parts/sk-dispatches.php
+msgid "Recent orders prepared for tracked delivery across Australia. Personal details are masked."
+msgstr ""
+
+#: inc/i18n.php
+msgid "Remove"
+msgstr "移除"
+
+#: template-parts/sk-footer.php
+msgid "Return policy"
+msgstr ""
+
+#: footer.php
+msgid "Returns"
+msgstr "退货"
+
+#: template-parts/sk-shell-open.php
+msgid "Search"
+msgstr "搜索"
+
+#: template-parts/sk-trust.php
+msgid "Secure checkout"
+msgstr ""
+
+#: single-product.php
+msgid "Secure payment"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "See what customers say about OZKAMA"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Select a photo to enlarge. Use the arrows or swipe to browse more."
+msgstr ""
+
+#: inc/i18n.php single-product.php
+msgid "Selected"
+msgstr "已选择"
+
+#: inc/i18n.php
+msgid "Selected order"
+msgstr "所选订单"
+
+#: footer.php
+msgid "Shipping"
+msgstr "配送"
+
+#: template-parts/shipping-labels.php
+msgid "Shipping label gallery"
+msgstr ""
+
+#: template-parts/shipping-labels.php
+msgid "Shipping label photographs"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Shipping policy"
+msgstr ""
+
+#: header.php template-parts/sk-footer.php template-parts/sk-shell-open.php
+msgid "Shop"
+msgstr "商店"
+
+#: template-parts/sk-goods.php
+msgid "Shop the range"
+msgstr ""
+
+#: inc/i18n.php
+msgid "Shopping cart"
+msgstr "购物车"
+
+#: header.php template-parts/sk-shell-open.php
+msgid "Skip to content"
+msgstr "跳转到正文"
+
+#: single-product.php
+msgid "Sold as listed cartons. Multi-carton quantities are shown in the bundle selector and should be checked before checkout. Prices are in AUD and include applicable taxes."
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Store introduction"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Subscribe"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "Subscribe to store updates"
+msgstr ""
+
+#: inc/i18n.php
+msgid "Subtotal"
+msgstr "小计"
+
+#: footer.php
+msgid "Sydney, Australia · Prices in AUD"
+msgstr ""
+
+#: footer.php
+msgid "Terms"
+msgstr "条款"
+
+#: template-parts/sk-footer.php
+msgid "Terms of service"
+msgstr ""
+
+#: template-parts/sk-goods.php
+msgid "The collection"
+msgstr ""
+
+#: inc/i18n.php
+msgid "This field"
+msgstr "此字段"
+
+#: template-parts/sk-footer.php
+msgid "Track order"
+msgstr ""
+
+#: template-parts/sk-hero.php template-parts/sk-trust.php
+msgid "Tracked AU delivery"
+msgstr ""
+
+#: single-product.php
+msgid "Tracked Australian delivery and payment options are listed in the"
+msgstr ""
+
+#: functions.php
+msgid "Try for the first time"
+msgstr ""
+
+#: single-product.php
+msgid "Typically 2–5 working days after dispatch."
+msgstr ""
+
+#: inc/i18n.php
+msgid "Unable to read your cart. Please refresh and try again."
+msgstr "无法读取购物车，请刷新后重试。"
+
+#: single-product.php template-parts/sk-goods.php template-parts/sk-guides.php
+msgid "View all"
+msgstr ""
+
+#: functions.php
+msgid "View cart"
+msgstr "查看购物车"
+
+#: inc/i18n.php
+msgid "View cart · "
+msgstr "查看购物车 · "
+
+#: template-parts/sk-dispatches.php
+msgid "View photo ↗"
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "What to expect after you place an order."
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "What to expect from listed tobacco pouches."
+msgstr ""
+
+#: template-parts/community-experiences.php
+msgid "What users say"
+msgstr ""
+
+#: template-parts/sk-footer.php
+msgid "WhatsApp"
+msgstr ""
+
+#: functions.php
+msgid "WhatsApp contact number"
+msgstr ""
+
+#: single-product.php
+msgid "Where can I confirm the version before ordering?"
+msgstr ""
+
+#: template-parts/sk-hero.php
+msgid "Wise · Bank · PayPal · USDT"
+msgstr ""
+
+#: single-product.php
+msgid "Wise · Bank · PayPal · USDT at checkout."
+msgstr ""
+
+#: template-parts/sk-guides.php
+msgid "Wise, bank transfer, PayPal and USDT support."
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "Write a review"
+msgstr ""
+
+#: template-parts/sk-age-gate.php
+msgid "You must be 18 or older to view tobacco products. Smoking harms your health."
+msgstr ""
+
+#: inc/i18n.php
+msgid "Your cart"
+msgstr "您的购物车"
+
+#: inc/i18n.php
+msgid "Your cart is empty. Add a pack to get started."
+msgstr "购物车为空，请先添加商品。"
+
+#: single-product.php
+msgid "and at checkout. Adults 18+ only. Smoking harms your health."
+msgstr ""
+
+#: single-product.php
+msgid "shipping policy"
+msgstr ""
+
+#: page-ka.php
+msgid "view our products"
+msgstr "查看商品"
+
+#: template-parts/sk-dispatches.php
+msgid "×"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "“Checkout was clear and WhatsApp answered before dispatch. Will order again.”"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "“Plain packaging, arrived next day in Sydney. Carton matched the listing.”"
+msgstr ""
+
+#: template-parts/sk-reviews.php
+msgid "“Tracked parcel to Brisbane. Stock looked as described. Adults only — as it should be.”"
+msgstr ""
+
+#: single-product.php template-parts/sk-dispatches.php
+msgid "‹"
+msgstr ""
+
+#: single-product.php template-parts/sk-dispatches.php
+msgid "›"
+msgstr ""
+
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] "%d 件商品"
+
+msgid "%d box"
+msgid_plural "%d boxes"
+msgstr[0] "%d 盒"
+
+msgid "%d sachet"
+msgid_plural "%d sachets"
+msgstr[0] "%d 袋"

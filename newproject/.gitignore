@@ -1,0 +1,37 @@
+# Generated site configuration and secrets
+/config/site.env
+/config/generated/
+
+# Per-site local/deployment environment files
+**/.env
+!**/.env.example
+
+# Generated runtime configuration
+/routing/rrs/gateway/config.json
+/routing/rrs/gateway/runtime.json
+/routing/rrs/gateway/cmd/server/runtime.json
+
+# Generated WordPress site profiles
+/wordpress/site-a/mu-plugins/000-site-profile.php
+/wordpress/site-b/mu-plugins/000-site-profile.php
+
+# Dependencies and build output
+**/node_modules/
+**/.vite/
+**/tsconfig.tsbuildinfo
+**/__pycache__/
+*.pyc
+wordpress/dist/
+wordpress/site-b/dist/
+
+# Local state, logs, backups and OS files
+**/.local/
+**/backups/
+**/artifacts/
+**/*.log
+**/*.sql
+**/*.sql.gz
+*.pem
+*.key
+.DS_Store
+._*

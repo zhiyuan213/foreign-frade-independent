@@ -1,0 +1,33 @@
+/* Navigation retains WordPress collapse and mobile behavior. */
+.wp-admin :is(#adminmenuback,#adminmenuwrap,#adminmenu){background:#fff}
+.wp-admin #adminmenu a{color:#606266}
+.wp-admin #adminmenu div.wp-menu-image:before{color:#909399}
+.wp-admin #adminmenu li.menu-top:hover,.wp-admin #adminmenu li.opensub>a.menu-top{background:#f5f7fa;color:#409eff}
+.wp-admin #adminmenu :is(a:hover,li.menu-top:hover>a){color:#2878c7;background:#ecf5ff}
+.wp-admin #adminmenu .wp-submenu{background:#f5f7fa}
+.wp-admin #adminmenu .wp-submenu a{color:#606266}
+.wp-admin #adminmenu :is(a.wp-has-current-submenu,a.current){background:#ecf5ff;color:#2878c7;font-weight:600}
+.wp-admin #adminmenu .wp-has-current-submenu .wp-menu-image:before{color:#409eff}
+.wp-admin #adminmenu .wp-submenu li.current a{color:#2878c7}
+.wp-admin #collapse-button{color:#606266}
+.wp-admin #adminmenu li.wp-has-current-submenu:after,.wp-admin #adminmenu li.current:after{border-right-color:#f2f3f5}
+
+/* Override the user's WordPress admin color scheme only on store screens. */
+body.wp-admin #adminmenu li.wp-has-current-submenu>a.wp-has-current-submenu,body.wp-admin #adminmenu li.current>a.menu-top{background:#409eff!important;color:#fff!important}
+body.wp-admin #adminmenu li.wp-has-current-submenu>a.wp-has-current-submenu .wp-menu-image:before{color:#fff!important}
+body.wp-admin #adminmenu .wp-submenu li.current>a{background:#ecf5ff!important;color:#2878c7!important}
+
+body.wp-admin #adminmenu,body.wp-admin #adminmenuwrap,body.wp-admin #adminmenuback{background:#fff!important}
+/* Core admin color schemes apply a more-specific dark background on focus. */
+body.wp-admin #adminmenu .wp-submenu,
+body.wp-admin #adminmenu .wp-has-current-submenu .wp-submenu,
+body.wp-admin #adminmenu .wp-has-current-submenu.opensub .wp-submenu,
+body.wp-admin #adminmenu a.wp-has-current-submenu:focus + .wp-submenu{background:#f5f7fa!important}
+body.wp-admin #adminmenu .wp-submenu a{color:#606266!important}
+body.wp-admin #adminmenu .wp-submenu a:hover,
+body.wp-admin #adminmenu .wp-submenu a:focus,
+body.wp-admin #adminmenu .wp-submenu li.current>a{background:#ecf5ff!important;color:#2878c7!important}
+body.wp-admin #adminmenu .wp-submenu a:focus-visible{outline:2px solid #2878c7;outline-offset:-2px}
+body.wp-admin #adminmenu .wp-submenu .wp-submenu-head{background:#f5f7fa!important;color:#303133!important}
+body.wp-admin #adminmenu li.wp-has-submenu.wp-not-current-submenu.opensub:hover:after,
+body.wp-admin #adminmenu li.wp-has-submenu.wp-not-current-submenu:focus-within:after{border-right-color:#f5f7fa!important}

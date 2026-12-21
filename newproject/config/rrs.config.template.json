@@ -1,0 +1,235 @@
+{
+  "server": {
+    "port": 8081,
+    "host": "127.0.0.1",
+    "mode": "http",
+    "tlsCert": "",
+    "tlsKey": "",
+    "trustedProxies": [],
+    "clientIPHeader": "CF-Connecting-IP",
+    "edgeFingerprintSecret": "",
+    "paymentReturnSecret": "",
+    "paymentReturnSecretPrevious": ""
+  },
+  "visitorGuard": {
+    "jsChallengeEnabled": true,
+    "cookieName": "_ses",
+    "ttlSec": 600,
+    "secret": "",
+    "thresholds": {
+      "bot": 0,
+      "trusted": 24
+    },
+    "signals": {
+      "uaHeadlessMatch": -25,
+      "uaBotMatch": -30,
+      "uaMissing": -40,
+      "uaTrustedBrowserMatch": 8,
+      "secFetchMissing": -12,
+      "secFetchAbnormal": -10,
+      "acceptNotHtml": -8,
+      "acceptLanguageMissing": -8,
+      "refererPresent": 6,
+      "l2FingerprintPresent": 6,
+      "l2FingerprintConsistent": 4,
+      "l2FingerprintAutomated": -35,
+      "l2FingerprintBrandMismatch": -20,
+      "l3RateLimited": -50,
+      "l3ClickTooFast": -20,
+      "l3ClickPlausible": 5,
+      "l3ReferrerMatch": 10,
+      "l3ReferrerMismatch": -15,
+      "l0FacebookCrawler": -45,
+      "l0GoogleCrawler": -45,
+      "l0TikTokCrawler": 0,
+      "l0Blacklist": -40,
+      "l0Tor": -35,
+      "l0Datacenter": -30,
+      "l0Vpn": -20,
+      "l0GeoDenied": -25
+    },
+    "uaTrusted": [
+      "Mozilla/5.0",
+      "Chrome/",
+      "Safari/",
+      "Firefox/",
+      "Edg/",
+      "Version/",
+      "Gecko"
+    ],
+    "uaHeadless": [
+      "HeadlessChrome",
+      "Headless/",
+      "PhantomJS",
+      "Playwright",
+      "Selenium",
+      "Puppeteer"
+    ],
+    "uaBot": [
+      "bot",
+      "spider",
+      "crawler",
+      "curl",
+      "wget",
+      "python-requests",
+      "Go-http-client",
+      "facebookexternalhit",
+      "facebot",
+      "meta-externalads",
+      "meta-externalagent",
+      "meta-externalfetcher",
+      "meta-webindexer",
+      "AdsBot-Google",
+      "Mediapartners-Google",
+      "Googlebot",
+      "APIs-Google",
+      "Storebot-Google",
+      "Google-InspectionTool",
+      "FeedFetcher-Google",
+      "GoogleOther",
+      "node-fetch",
+      "okhttp",
+      "python"
+    ],
+    "fingerprint": {
+      "uaBrandJa4Prefix": {
+        "chrome": "t13d",
+        "edge": "t13d",
+        "firefox": "t13d",
+        "safari": "t13d"
+      },
+      "ja4AutomatedPrefixes": [
+        "t13d010300",
+        "t12d020300"
+      ],
+      "ja3AutomatedHashes": [
+        "b32309a26951912a987530c2f1f2f9e5"
+      ]
+    },
+    "behavior": {
+      "rateLimit": {
+        "enabled": true,
+        "windowSec": 60,
+        "maxRequests": 20,
+        "keyBy": "ip",
+        "maxKeys": 10000
+      },
+      "clickTime": {
+        "enabled": true,
+        "minElapsedMs": 200,
+        "maxElapsedMs": 3600000,
+        "header": "x-click-time"
+      },
+      "referrer": {
+        "expectedDomains": [
+          "facebook.com",
+          "m.facebook.com",
+          "l.facebook.com",
+          "lm.facebook.com",
+          "google.com",
+          "www.google.com",
+          "googleadservices.com",
+          "www.googleadservices.com",
+          "doubleclick.net"
+        ],
+        "siteDomains": []
+      }
+    },
+    "powDifficulty": 3,
+    "powTtlSec": 120,
+    "noChallengePaths": [
+      "/wp-json/ozab/v1/sso/",
+      "/checkout/order-received/"
+    ],
+    "legacyAdminPaths": [
+      "/wp-login.php",
+      "/wp-admin/"
+    ],
+    "gatedAdminPaths": [
+      "/oz-login.php",
+      "/oz-admin/"
+    ],
+    "ssoPaths": [
+      "/wp-json/ozab/v1/sso/"
+    ],
+    "sticky": {
+      "enabled": true,
+      "ttlSec": 2700,
+      "maxEntries": 50000,
+      "keyBy": "ip_fp"
+    },
+    "tiktok": {
+      "enabled": true,
+      "enforce": false
+    },
+    "network": {
+      "enabled": true,
+      "dataDir": "data/l0",
+      "lists": {
+        "facebook": {
+          "enabled": true,
+          "file": "facebook.cidr",
+          "action": "block"
+        },
+        "google": {
+          "enabled": true,
+          "file": "google.cidr",
+          "action": "block"
+        },
+        "blacklist": {
+          "enabled": true,
+          "file": "blacklist.cidr",
+          "action": "block"
+        },
+        "tor": {
+          "enabled": true,
+          "file": "tor.cidr",
+          "action": "block"
+        },
+        "datacenter": {
+          "enabled": true,
+          "file": "datacenter.cidr",
+          "action": "penalty"
+        },
+        "vpn": {
+          "enabled": true,
+          "file": "vpn.cidr",
+          "action": "penalty"
+        },
+        "tiktok": {
+          "enabled": true,
+          "file": "tiktok.cidr",
+          "action": "penalty"
+        }
+      },
+      "geo": {
+        "enabled": true,
+        "file": "geo-country.csv.gz",
+        "action": "block",
+        "allowCountries": [],
+        "denyCountries": []
+      }
+    },
+    "routes": {
+      "user": {
+        "target": "",
+        "mode": "proxy",
+        "pow": {
+          "enabled": true,
+          "difficulty": 3
+        }
+      },
+      "bot": {
+        "target": "",
+        "mode": "proxy",
+        "pow": {
+          "enabled": true,
+          "difficulty": 1
+        }
+      }
+    },
+    "htmlRewrite": {
+      "enabled": true
+    }
+  }
+}

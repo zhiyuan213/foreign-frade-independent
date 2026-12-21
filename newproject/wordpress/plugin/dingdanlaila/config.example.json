@@ -1,0 +1,18 @@
+{
+  "public_origin": "https://notify.example.com",
+  "database": "/var/lib/dingdanlaila/hub.sqlite3",
+  "sites": {},
+  "wechat": {
+    "app_id": "替换为服务号 AppID",
+    "app_secret": "替换为服务号 AppSecret",
+    "token": "替换为微信回调 Token",
+    "aes_key": "替换为微信后台的 43 位 EncodingAESKey",
+    "template_id": "替换为本服务号模板 ID",
+    "fields": {
+      "thing1": "site_name",
+      "character_string2": "order_number",
+      "thing3": "money",
+      "time4": "paid_at"
+    }
+  }
+}

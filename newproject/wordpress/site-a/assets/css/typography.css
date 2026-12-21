@@ -1,0 +1,13 @@
+/* Shared typography across the React storefront and WooCommerce pages. */
+:root, body {
+  --font: "Barlow Condensed", "DM Sans", system-ui, sans-serif;
+  --display: "Barlow Condensed", "DM Sans", system-ui, sans-serif;
+  --sk-body: "Barlow Condensed", "DM Sans", system-ui, sans-serif;
+  --sk-display: "Barlow Condensed", "DM Sans", system-ui, sans-serif;
+}
+body, body :where(header, main, footer, #root, .woocommerce, .contact-dock, .drawer, .mobile-nav) :where(h1,h2,h3,h4,h5,h6,p,a,span,div,label,button,input,select,textarea,li,dt,dd,th,td,strong,em),
+body :where(button,input,select,textarea) {
+  font-family: var(--font) !important;
+}
+
+.logo .logo-sub { white-space: nowrap; font-weight: 700; }

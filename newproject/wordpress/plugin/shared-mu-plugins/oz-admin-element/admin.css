@@ -1,0 +1,85 @@
+/* Native WooCommerce controls, styled without replacing their behavior. */
+body.oz-admin-element{--oz-primary:#409eff;--oz-link:#2878c7;--oz-border:#dcdfe6;--oz-text:#303133;--oz-muted:#606266;--wp-admin-theme-color:#409eff;--wp-admin-theme-color-darker-10:#337ecc;--wp-admin-theme-color-darker-20:#2878c7;background:#f2f3f5;color:var(--oz-text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.oz-admin-element #wpbody-content{color:var(--oz-text)}
+.oz-admin-element #wpbody-content a{color:var(--oz-link)}
+.oz-admin-element #wpbody-content a:hover{color:#1d5b99}
+.oz-admin-element #wpbody-content .wrap>h1{font-size:24px;font-weight:600;color:#303133;margin-bottom:16px}
+.oz-admin-element #wpbody-content :is(h2,h3){color:#303133}
+.oz-admin-element #wpbody-content :is(.description,.help){color:#606266}
+/* Navigation retains WordPress collapse and mobile behavior. */
+.oz-admin-element :is(#adminmenuback,#adminmenuwrap,#adminmenu){background:#fff}
+.oz-admin-element #adminmenu a{color:#606266}
+.oz-admin-element #adminmenu div.wp-menu-image:before{color:#909399}
+.oz-admin-element #adminmenu li.menu-top:hover,.oz-admin-element #adminmenu li.opensub>a.menu-top{background:#f5f7fa;color:#409eff}
+.oz-admin-element #adminmenu :is(a:hover,li.menu-top:hover>a){color:#2878c7;background:#ecf5ff}
+.oz-admin-element #adminmenu .wp-submenu{background:#f5f7fa}
+.oz-admin-element #adminmenu .wp-submenu a{color:#606266}
+.oz-admin-element #adminmenu :is(a.wp-has-current-submenu,a.current){background:#ecf5ff;color:#2878c7;font-weight:600}
+.oz-admin-element #adminmenu .wp-has-current-submenu .wp-menu-image:before{color:#409eff}
+.oz-admin-element #adminmenu .wp-submenu li.current a{color:#2878c7}
+.oz-admin-element #collapse-button{color:#606266}
+.oz-admin-element #adminmenu li.wp-has-current-submenu:after,.oz-admin-element #adminmenu li.current:after{border-right-color:#f2f3f5}
+/* Cards, notices and tabs. */
+.oz-admin-element #wpbody-content :is(.postbox,.woocommerce-BlankState,.woocommerce-card,.components-card,.woocommerce-table){border:1px solid #e4e7ed;border-radius:6px;background:#fff;box-shadow:0 2px 8px #30313306}
+.oz-admin-element #wpbody-content .postbox-header{border-bottom:1px solid #ebeef5;background:#fafafa;border-radius:6px 6px 0 0}
+.oz-admin-element #wpbody-content .postbox-header h2{font-size:14px;font-weight:600;padding:14px 16px}
+.oz-admin-element #wpbody-content .notice{border-top:1px solid #e4e7ed;border-right:1px solid #e4e7ed;border-bottom:1px solid #e4e7ed;border-radius:4px;box-shadow:none}
+.oz-admin-element #wpbody-content .notice-success{border-left-color:#67c23a;background:#f0f9eb}
+.oz-admin-element #wpbody-content .notice-warning{border-left-color:#e6a23c;background:#fdf6ec}
+.oz-admin-element #wpbody-content .notice-error{border-left-color:#f56c6c;background:#fef0f0}
+.oz-admin-element #wpbody-content .notice-info{border-left-color:#409eff;background:#ecf5ff}
+.oz-admin-element #wpbody-content .nav-tab-wrapper{border-bottom:1px solid #dcdfe6;margin-bottom:20px}
+.oz-admin-element #wpbody-content .nav-tab{background:transparent;border:0;border-bottom:2px solid transparent;margin:0 18px 0 0;padding:12px 4px;color:#606266;font-size:14px;font-weight:500}
+.oz-admin-element #wpbody-content .nav-tab-active{border-bottom-color:#409eff;color:#2878c7;background:transparent}
+/* Form controls: exclude checkboxes, radios, hidden inputs and editor controls. */
+.oz-admin-element #wpbody-content :is(input[type=text],input[type=search],input[type=email],input[type=url],input[type=number],input[type=password],input[type=date],select,textarea){border:1px solid #dcdfe6;border-radius:4px;background-color:#fff;color:#606266;box-shadow:none;font-size:13px}
+.oz-admin-element #wpbody-content :is(input[type=text],input[type=search],input[type=email],input[type=url],input[type=number],input[type=password],input[type=date],select){min-height:32px;line-height:30px}
+.oz-admin-element #wpbody-content :is(input,select,textarea):focus{border-color:#409eff;box-shadow:0 0 0 2px #409eff26;outline:none}
+.oz-admin-element #wpbody-content :is(input,select,textarea):disabled{background-color:#f5f7fa;color:#909399;cursor:not-allowed}
+.oz-admin-element #wpbody-content :is(input[type=checkbox],input[type=radio]){border-color:#c0c4cc;box-shadow:none}
+.oz-admin-element #wpbody-content input[type=checkbox]{border-radius:3px}
+.oz-admin-element #wpbody-content .select2-container .select2-selection{border:1px solid #dcdfe6;border-radius:4px;min-height:32px;box-shadow:none}
+.oz-admin-element #wpbody-content .select2-container--default .select2-selection--single .select2-selection__rendered{line-height:30px;color:#606266}
+.oz-admin-element .select2-dropdown{border-color:#dcdfe6;box-shadow:0 4px 12px #30313318}
+.oz-admin-element .select2-results__option--highlighted[aria-selected]{background:#ecf5ff!important;color:#2878c7!important}
+/* Buttons: keep small icon actions and Gutenberg toolbar dimensions intact. */
+.oz-admin-element #wpbody-content :is(.button,.page-title-action){background:#fff;border:1px solid #dcdfe6;border-radius:4px;color:#606266;box-shadow:none;text-shadow:none;font-weight:500;min-height:32px;line-height:30px;padding:0 13px}
+.oz-admin-element #wpbody-content :is(.button,.page-title-action):hover{background:#ecf5ff;border-color:#b3d8ff;color:#2878c7}
+.oz-admin-element #wpbody-content :is(.button-primary,.components-button.is-primary){background:#409eff;border-color:#409eff;color:#fff;border-radius:4px;box-shadow:none}
+.oz-admin-element #wpbody-content :is(.button-primary,.components-button.is-primary):hover{background:#337ecc;border-color:#337ecc;color:#fff}
+.oz-admin-element #wpbody-content :is(.button,.page-title-action,.components-button):focus-visible{outline:2px solid #2878c7;outline-offset:2px}
+.oz-admin-element #wpbody-content :is(.button:disabled,.button.disabled,.components-button:disabled){background:#f5f7fa!important;border-color:#e4e7ed!important;color:#909399!important;cursor:not-allowed;box-shadow:none!important}
+.oz-admin-element #wpbody-content .wc-action-button{padding:0;width:32px;height:32px}
+.oz-admin-element #wpbody-content :is(.submitdelete,.row-actions .trash a,.row-actions .delete a){color:#c03c3c}
+/* Lists and order detail tables. */
+.oz-admin-element #wpbody-content table.widefat{border:1px solid #e4e7ed;border-spacing:0;border-radius:6px;box-shadow:none;background:#fff}
+.oz-admin-element #wpbody-content .widefat :is(thead th,thead td,tfoot th,tfoot td){background:#f5f7fa;color:#606266;border-color:#ebeef5;font-weight:600}
+.oz-admin-element #wpbody-content .widefat th{font-size:13px}
+.oz-admin-element #wpbody-content .widefat td{color:#606266;font-size:13px}
+.oz-admin-element #wpbody-content .wp-list-table tbody :is(th,td){border-bottom:1px solid #ebeef5;padding-top:14px;padding-bottom:14px}
+.oz-admin-element #wpbody-content .wp-list-table tbody tr:nth-child(odd){background:#fff}
+.oz-admin-element #wpbody-content .wp-list-table tbody tr:hover{background:#f5f7fa}
+.oz-admin-element #wpbody-content .wp-list-table tbody tr:last-child :is(th,td){border-bottom:0}
+.oz-admin-element #wpbody-content .tablenav{height:auto;min-height:38px;margin:14px 0}
+.oz-admin-element #wpbody-content .tablenav :is(.actions,.tablenav-pages){padding-bottom:6px}
+.oz-admin-element #wpbody-content .tablenav-pages :is(a,span.tablenav-pages-navspan){border-radius:4px;border:1px solid #dcdfe6;background:#fff;color:#606266}
+.oz-admin-element #wpbody-content .tablenav-pages a:hover{background:#ecf5ff;border-color:#409eff;color:#2878c7}
+.oz-admin-element #wpbody-content .subsubsub{margin:4px 0 14px;color:#c0c4cc}
+.oz-admin-element #wpbody-content .subsubsub a{display:inline-block;padding:4px 2px;color:#606266}
+.oz-admin-element #wpbody-content .subsubsub a.current{color:#2878c7;font-weight:600}
+.oz-admin-element #wpbody-content .subsubsub .count{color:#909399}
+.oz-admin-element #wpbody-content mark.order-status{border:1px solid #dcdfe6;border-radius:4px;background:#f4f4f5;color:#606266;font-size:12px;line-height:24px;white-space:nowrap}
+.oz-admin-element #wpbody-content mark.order-status>span{margin:0 8px}
+.oz-admin-element #wpbody-content :is(mark.status-processing,mark.status-completed){background:#f0f9eb;border-color:#c2e7b0;color:#447c26}
+.oz-admin-element #wpbody-content :is(mark.status-pending,mark.status-on-hold){background:#fdf6ec;border-color:#f5dab1;color:#94631b}
+.oz-admin-element #wpbody-content mark.status-failed{background:#fef0f0;border-color:#fbc4c4;color:#bd4141}
+.oz-admin-element #wpbody-content mark.status-refunded{background:#ecf5ff;border-color:#b3d8ff;color:#2878c7}
+.oz-admin-element #woocommerce-order-items .woocommerce_order_items :is(thead th,thead td){background:#f5f7fa;color:#606266}
+.oz-admin-element #woocommerce-order-items .wc-order-totals{color:#303133}
+.oz-admin-element #wpbody-content .woocommerce-layout__header{box-shadow:none;border-bottom:1px solid #e4e7ed;background:#fff}
+.oz-admin-element #wpbody-content .woocommerce-layout__header-heading{font-weight:600}
+@media(max-width:782px){.oz-admin-element #wpbody-content .wrap>h1{font-size:22px}.oz-admin-element #wpbody-content :is(.button,.page-title-action){min-height:36px;line-height:34px}.oz-admin-element #wpbody-content .tablenav .actions{float:none;margin-bottom:6px}.oz-admin-element #wpbody-content .search-box{margin-bottom:14px}.oz-admin-element #wpbody-content .nav-tab{margin-right:12px;padding-inline:2px}.oz-admin-element #wpbody-content .wp-list-table tbody :is(th,td){padding-top:10px;padding-bottom:10px}}
+/* Override the user's WordPress admin color scheme only on store screens. */
+body.oz-admin-element #adminmenu li.wp-has-current-submenu>a.wp-has-current-submenu,body.oz-admin-element #adminmenu li.current>a.menu-top{background:#409eff!important;color:#fff!important}
+body.oz-admin-element #adminmenu li.wp-has-current-submenu>a.wp-has-current-submenu .wp-menu-image:before{color:#fff!important}
+body.oz-admin-element #adminmenu .wp-submenu li.current>a{background:#ecf5ff!important;color:#2878c7!important}

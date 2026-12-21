@@ -1,0 +1,4 @@
+Brand SVG artwork sourced from activemerchant/payment_icons:
+https://github.com/activemerchant/payment_icons/tree/master/app/assets/images/payment_icons
+Files: visa.svg, master.svg, paypal.svg. Brand trademarks belong to their owners.
+Additional files: american_express.svg, diners_club.svg from the same source. bank-transfer.svg is a custom generic bank icon.

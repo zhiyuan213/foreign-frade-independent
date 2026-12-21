@@ -1,0 +1,74 @@
+/* Familiar customers: product selection precedes education. */
+#root main{display:flex;flex-direction:column}
+#root main>.hero,#root .desire,#root #how,#root #about,#root .cta-band{display:none}
+#root #product{order:0;padding:30px 0 40px;margin:0}
+#root #shipping{order:1}#root #support{order:2}#root #faq{order:3}
+#root .product-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px 36px;padding:28px;background:#fffefa;align-items:start;overflow:visible}
+#root .gallery{display:contents}
+#root .gallery-main{grid-column:1;grid-row:1;min-height:0;height:360px;padding:16px;border:0;background:#f6f5ef}
+#root .gallery-main img{width:100%;height:328px;max-height:328px;object-fit:contain}
+#root .thumbs{grid-column:1;grid-row:2;display:flex;justify-content:center;gap:12px}
+#root .thumb{width:64px;height:64px}
+#root .product-info{grid-column:2;grid-row:1/4;padding:0;gap:12px;min-width:0}
+#root .stock{margin:0;font-size:15px;order:0}
+#root .product-info h2{margin:0;font-size:40px;line-height:1.1;order:1}
+#root .product-meta{margin:0;font-size:16px;line-height:1.45;order:2}
+#root .product-info>.pack-label{margin:8px 0 4px;order:3}
+#root .packs{order:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#root .pack{display:flex;flex-direction:column;min-width:0;min-height:146px;padding:22px 12px 12px;gap:8px;text-align:left}
+#root .pack-right{order:-1;align-items:flex-start;text-align:left;flex-shrink:1;gap:3px}
+#root .pack-title{font-size:19px;line-height:1.15}.pack-note{font-weight:400}
+#root .pack-left{gap:3px}#root .pack-price{font-size:27px;font-weight:600}
+#root .pack-sub{display:none}#root .pack-badge{top:-8px;right:6px;font-size:10px;padding:3px 5px;letter-spacing:.015em}
+#root .price-row{order:5;margin:0;gap:12px;align-items:center}
+#root .price-row:before{content:'Total';font-size:17px;color:var(--muted)}
+#root .price-row .price{font-size:32px}
+#root .qty-row{order:6;margin:0;justify-content:space-between}
+#root .qty button{width:44px;height:40px}
+#root .actions{order:7;display:flex;flex-direction:column;gap:9px;margin:0}
+#root .actions .btn{min-height:48px;padding:10px 20px}
+#root .actions .btn-ghost{order:0;background:#102a22;color:#fffefa;border:1px solid #102a22}
+#root .actions .btn-dark{order:1;background:transparent;color:#102a22;border:1px solid #b4c0b7}
+#root .trust-strip{order:8;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0}
+#root .trust-item{font-size:13px;padding:9px 4px;text-align:center}
+#root .store-error{order:9}
+#root .purchase-details{order:10;border-top:1px solid var(--line);padding-top:12px;font-size:17px}
+#root .purchase-details summary{cursor:pointer;min-height:36px;font-weight:600}
+#root .purchase-details p{margin:10px 0;line-height:1.6}
+#root .pay-offers{grid-column:1/-1;grid-row:4;margin:4px 0 0;padding:14px 0 0;border:0;border-top:1px solid var(--line);background:transparent;gap:4px}
+#root .pay-offers-head strong,#root .payment-options>p:first-child,#root .pay-offers>p{display:none}
+#root .pay-offers .payment-methods{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0}
+#root .payment-brand-card{width:65px;min-height:38px;padding:4px;border:0;background:transparent}
+#root .payment-brand-card img{width:55px;height:28px}#root .payment-brand-card span{display:none}
+#root .pay-offers .payment-method-note{font-size:13px;margin:4px 0 0;padding:4px 0;border:0}
+#root .section{padding:42px 0}#root .section-title{font-size:36px}
+.purchase-bar{display:none}
+@media(max-width:960px){#root .product-card{gap:20px;padding:22px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}#root .product-info h2{font-size:32px}#root .gallery-main{height:300px}#root .gallery-main img{height:270px}}
+@media(max-width:600px){
+ #root #product{padding:14px 0 26px}#root #product>.container{width:calc(100% - 28px)}
+ #root .product-card{grid-template-columns:1fr;gap:12px;padding:16px;border-radius:8px}
+ #root .gallery-main{grid-column:1;grid-row:1;height:110px;padding:0;background:transparent}
+ #root .gallery-main img{height:110px;max-height:110px;width:100%}
+ #root .thumbs{display:none}
+ #root .product-info{grid-column:1;grid-row:2;gap:9px}
+ #root .product-info h2{font-size:29px;line-height:1.08}
+ #root .stock{font-size:13px}#root .product-meta{font-size:14px}#root .product-meta br{display:none}
+ #root .product-info>.pack-label{font-size:14px;margin:4px 0 3px}
+ #root .packs{gap:7px}#root .pack{min-height:120px;padding:18px 8px 8px;gap:5px;border-radius:5px}
+ #root .pack-title{font-size:16px}#root .pack-note{font-size:12px}#root .pack-price{font-size:24px}#root .pack-compare{font-size:12px}#root .pack-badge{font-size:9px;right:3px}
+ #root .price-row .price{font-size:28px}#root .qty-row{font-size:15px}#root .qty{height:38px}#root .qty button{height:36px}
+ #root .trust-item{font-size:12px;padding:7px 3px}#root .purchase-details{font-size:16px;padding-top:9px}
+ #root .pay-offers{grid-row:3;grid-column:1;padding-top:10px}#root .payment-brand-card{width:40px}#root .payment-brand-card img{width:38px;height:22px}
+ #root .pay-offers .payment-methods{gap:5px}#root .section{padding:30px 0}#root .section-title{font-size:30px}
+ .purchase-bar:not([hidden]){position:fixed;inset:auto 0 0;z-index:65;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:#fffefa;border-top:1px solid #d5dccf;box-shadow:0 -4px 18px #102a220a}
+ .purchase-bar strong{font-size:24px;color:#102a22}.purchase-bar small{display:block;font-size:13px;color:#606c65}.purchase-bar button{background:#102a22;color:#fffefa;padding:12px 26px;border-radius:5px;min-height:46px;font:600 18px 'Barlow Condensed',sans-serif}
+ .purchase-bar button:disabled{opacity:.55}body.purchase-bar-active{padding-bottom:90px}
+}
+@media(max-width:360px){#root .product-card{padding:12px}#root .pack-title{font-size:14px}#root .pack-badge{font-size:8px}#root .trust-item{font-size:11px}}
+
+@media(max-width:600px){#root .product-meta br{display:initial}}
+
+/* Restore the original hero; keep the purchase panel immediately below it. */
+#root main>.hero{display:block;order:-1}
+#root #product{padding-top:30px}
+@media(max-width:600px){#root #product{padding-top:18px}}

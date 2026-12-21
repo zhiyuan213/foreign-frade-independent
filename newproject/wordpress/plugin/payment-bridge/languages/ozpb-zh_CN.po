@@ -1,0 +1,146 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: zh_CN\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid " via PayPal. Fulfilment and order support: "
+msgstr "，通过 PayPal 收款。履约和订单支持："
+
+msgid ". You approve payment on PayPal."
+msgstr "。请在 PayPal 上确认付款。"
+
+msgid "Check payment status"
+msgstr "刷新付款状态"
+
+msgid "Checkout"
+msgstr "收银台"
+
+msgid "Collected by "
+msgstr "收款方："
+
+msgid "Confirming payment"
+msgstr "确认付款"
+
+msgid "Confirming your payment"
+msgstr "正在确认付款"
+
+msgid "Connecting to PayPal. Please wait…"
+msgstr "正在连接 PayPal，请稍候…"
+
+msgid "Continue to PayPal"
+msgstr "前往 PayPal"
+
+msgid "Continue to securely pay with PayPal."
+msgstr "继续前往支付页面，通过 PayPal 安全付款。"
+
+msgid "Fees"
+msgstr "费用"
+
+msgid "If you have already paid, please do not pay again."
+msgstr "如果已在 PayPal 完成付款，请勿重复支付。"
+
+msgid "If you have not reached PayPal, use the button below. If you already paid, return to your order."
+msgstr "如果尚未进入 PayPal，请使用下方按钮。如果已经付款，请返回订单。"
+
+msgid "Opening PayPal…"
+msgstr "正在打开 PayPal…"
+
+msgid "Order #"
+msgstr "订单号 #"
+
+msgid "Order number"
+msgstr "订单号"
+
+msgid "Order total"
+msgstr "订单金额"
+
+msgid "Pay with PayPal"
+msgstr "使用 PayPal 付款"
+
+msgid "Payment is confirmed only after verification."
+msgstr "付款结果以系统核实的到账记录为准。"
+
+msgid "Refund synchronisation failed: "
+msgstr "退款同步失败："
+
+msgid "Return to your order"
+msgstr "返回订单"
+
+msgid "Review your total, then continue to PayPal."
+msgstr "请核对总金额，然后前往 PayPal。"
+
+msgid "Sandbox · Test payment only"
+msgstr "沙盒 · 仅用于测试付款"
+
+msgid "Select Continue to PayPal to complete payment."
+msgstr "选择“前往 PayPal”完成付款。"
+
+msgid "Shipping"
+msgstr "运费"
+
+msgid "Tax: "
+msgstr "税费："
+
+msgid "The PayPal payment link is temporarily unavailable. Please check your order shortly."
+msgstr "PayPal 付款链接暂不可用，请稍后核对订单。"
+
+msgid "The order access link is invalid."
+msgstr "订单访问凭证无效。"
+
+msgid "The order total has changed. Please contact the store before paying again."
+msgstr "已发起支付的订单金额发生变化，请人工核对。"
+
+msgid "The payment account is currently unavailable."
+msgstr "旧账户配置尚不可用。"
+
+msgid "The payment address is invalid."
+msgstr "对端付款地址无效。"
+
+msgid "The payment link is invalid."
+msgstr "付款链接无效。"
+
+msgid "The payment order does not exist."
+msgstr "支付单不存在。"
+
+msgid "The payment order has changed. Please contact the store before paying again."
+msgstr "已有支付订单的内容发生变化，请人工核对，不能覆盖原订单。"
+
+msgid "The payment order no longer exists. Please contact the store."
+msgstr "支付订单已被删除，请联系商户。"
+
+msgid "The payment order total does not match."
+msgstr "镜像订单金额保存不一致。"
+
+msgid "The payment reference has changed. Please contact the store."
+msgstr "支付关联变更，请联系商户。"
+
+msgid "The payment source or return link is invalid."
+msgstr "来源或返回凭证无效。"
+
+msgid "The returned PayPal order does not match."
+msgstr "PayPal 返回的订单不一致。"
+
+msgid "This order cannot be paid."
+msgstr "订单不可支付。"
+
+msgid "This payment link has expired. Please return to your order."
+msgstr "付款链接已过期，请返回原站重新进入付款。"
+
+msgid "This payment link has expired. Return to your order to continue."
+msgstr "付款链接已过期，请返回订单继续操作。"
+
+msgid "This payment page has expired. Please refresh it."
+msgstr "付款页面已过期，请刷新。"
+
+msgid "Total"
+msgstr "合计"
+
+msgid "Waiting for payment confirmation"
+msgstr "等待付款结果"
+
+msgid "We check your payment every %d seconds. Once confirmed, you will be redirected to your order automatically."
+msgstr "系统每 %d 秒自动核对付款状态，确认到账后会自动跳转至订单详情。"
+
+msgid "We could not confirm this payment. Please check your order or contact the store before paying again."
+msgstr "暂时无法确认付款。请核对订单或联系商户，请勿重复支付。"
+
+msgid "Your payment is being verified. Return to your order for the latest status. Please do not pay again."
+msgstr "正在核实付款。请返回订单查看最新状态，请勿重复支付。"

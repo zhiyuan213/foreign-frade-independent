@@ -1,0 +1,84 @@
+name: ${COMPOSE_PROJECT_NAME:-site-b-local}
+
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress_b
+      MARIADB_USER: wordpress_b
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Run scripts/init-site.py first}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Run scripts/init-site.py first}
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: [CMD, healthcheck.sh, --connect, --innodb_initialized]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    ports:
+      - '127.0.0.1:${WP_PORT:-8094}:80'
+    environment: &wp_env
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress_b
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+      WORDPRESS_DB_NAME: wordpress_b
+      OZPB_ACCOUNTS_KEY: ${OZPB_ACCOUNTS_KEY:?Run scripts/init-site.py first}
+      WP_URL: ${WP_URL:-http://localhost:8094}
+      WP_ADMIN_USER: ${WP_ADMIN_USER:-site_admin}
+      WP_ADMIN_PASSWORD: ${WP_ADMIN_PASSWORD}
+      WP_ADMIN_EMAIL: ${WP_ADMIN_EMAIL}
+      WP_TITLE: ${WP_TITLE:-Site B}
+      WP_TAGLINE: ${WP_TAGLINE:-}
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_ENVIRONMENT_TYPE', 'local');
+        define('DISABLE_WP_CRON', true);
+        define('DISALLOW_FILE_EDIT', true);
+        define('WP_HOME', '${WP_URL:-http://localhost:8094}');
+        define('WP_SITEURL', '${WP_URL:-http://localhost:8094}');
+        define('OZPB_ACCOUNTS_KEY', getenv('OZPB_ACCOUNTS_KEY'));
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes: &wp_volumes
+      - wordpress:/var/www/html
+      - ./theme/site-b:/var/www/html/wp-content/themes/site-b
+      - ./mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+      - ./plugins/flypay:/var/www/html/wp-content/plugins/flypay:ro
+      - ../plugin/payment-bridge:/var/www/html/wp-content/plugins/payment-bridge:ro
+      - ../plugin/oz-flypay:/var/www/html/wp-content/plugins/oz-flypay:ro
+      - ../plugin/admin-bridge:/var/www/html/wp-content/plugins/admin-bridge:ro
+      - ../plugin/oz-paypal-whatsapp:/var/www/html/wp-content/plugins/oz-paypal-whatsapp:ro
+
+  cli:
+    image: wordpress:cli-php8.3
+    profiles: [tools]
+    user: '33:33'
+    environment:
+      <<: *wp_env
+      WP_CLI_CACHE_DIR: /tmp/wp-cli-cache
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes: *wp_volumes
+
+  cron:
+    image: wordpress:cli-php8.3
+    user: '33:33'
+    restart: unless-stopped
+    depends_on:
+      - wordpress
+    environment:
+      <<: *wp_env
+      WP_CLI_CACHE_DIR: /tmp/wp-cli-cache
+    volumes: *wp_volumes
+    entrypoint: ['/bin/sh', '-c']
+    command: ['while true; do wp cron event run --due-now || true; sleep 60; done']
+
+volumes:
+  db:
+  wordpress:

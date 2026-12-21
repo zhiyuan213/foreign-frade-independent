@@ -1,0 +1,20 @@
+{
+  "name": "@traffic-router/router-worker",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@traffic-router/protocol": "workspace:*",
+    "@traffic-router/rule-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20241022.0",
+    "miniflare": "3.20241022.0",
+    "wrangler": "3.78.12"
+  }
+}

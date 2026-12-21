@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>请稍候…</title>
+  <style>
+    :root { color-scheme: light; --cf-text:#313131; --cf-muted:#666; --cf-ok:#22833c; --cf-err:#b42318; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; min-height:100svh; display:flex; flex-direction:column; background:#fff; color:var(--cf-text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",Arial,sans-serif; -webkit-font-smoothing:antialiased; }
+    .main { flex:1; width:100%; padding:clamp(72px,17vh,160px) 32px 64px; }
+    .panel { max-width:896px; margin:0 auto; }
+    h1 { margin:0 0 16px; font-size:24px; font-weight:500; line-height:1.4; }
+    .lead { margin:0 0 32px; color:var(--cf-muted); font-size:16px; line-height:1.7; }
+    .widget { display:flex; align-items:center; gap:14px; width:fit-content; max-width:100%; min-height:66px; padding:18px 22px; border:1px solid #d8d8d8; border-radius:3px; background:#fafafa; }
+    .widget-icon { flex:0 0 24px; display:flex; align-items:center; justify-content:center; }
+    .widget-icon svg { display:block; }
+    .spinner { width:24px; height:24px; border:3px solid #d9d9d9; border-top-color:#535353; border-radius:50%; animation:spin .85s linear infinite; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+    .widget-label { font-size:15px; line-height:1.6; }
+    .widget.is-done { border-color:#aacdb3; background:#f7fbf8; }
+    .widget.is-error { border-color:#e3b8b4; background:#fffafa; }
+    .widget-label.is-done { color:var(--cf-ok); }
+    .widget-label.is-error { color:var(--cf-err); }
+    .explanation { margin:36px 0 0; max-width:620px; font-size:15px; line-height:1.8; color:var(--cf-muted); }
+    button { margin-top:20px; padding:10px 18px; border:1px solid #777; border-radius:3px; background:#fff; color:var(--cf-text); font:inherit; font-size:14px; cursor:pointer; }
+    button:hover { background:#f3f3f3; }
+    button:focus-visible { outline:3px solid #517da9; outline-offset:4px; }
+    [hidden] { display:none !important; }
+    .noscript { margin-top:20px; color:var(--cf-err); line-height:1.6; }
+    .foot { width:calc(100% - 64px); max-width:896px; margin:0 auto; padding:22px 0 28px; border-top:1px solid #e5e5e5; text-align:center; font-size:12px; line-height:1.6; color:#737373; }
+    @media(max-width:480px) { .main { padding:64px 24px 48px; } h1 { font-size:21px; } .widget { width:100%; padding:16px; } .foot { width:calc(100% - 48px); } }
+    @media(prefers-reduced-motion:reduce) { .spinner { animation:none; } }
+  </style>
+</head>
+<body>
+  <main class="main">
+    <div class="panel">
+
+      <h1>正在验证您的浏览器</h1>
+      <p class="lead">这通常只需几秒钟。验证完成后将自动继续。</p>
+
+      <!-- Automatic browser verification status -->
+      <div class="widget is-busy" id="widget">
+        <div class="widget-icon" id="icon">
+          <div class="spinner" id="spinner" aria-hidden="true"></div>
+        </div>
+        <span class="widget-label" id="state" role="status" aria-live="polite">正在验证…</span>
+      </div>
+      <p class="explanation">为确保连接安全，本站需要先完成浏览器验证。</p>
+      <button id="retry" type="button" hidden>重新验证</button>
+      <noscript><p class="noscript">此页面需要 JavaScript 支持。</p></noscript>
+    </div>
+  </main>
+  <footer class="foot">站点连接安全检查</footer>
+
+  <script>
+    // The server still checks SHA-256(seed + nonce) and the signed challenge TTL.
+    // Yield once per batch, never once per hash. Both execution paths use this solver.
+    async function solve(seed, difficulty, report, stopped) {
+      var encoder = new TextEncoder();
+      var wholeBytes = Math.floor(difficulty / 2);
+      var halfByte = difficulty % 2;
+      var nonce = 0;
+      while (!stopped()) {
+        for (var i = 0; i < 256; i++, nonce++) {
+          if (stopped()) return null;
+          var hash = new Uint8Array(await crypto.subtle.digest('SHA-256', encoder.encode(seed + nonce)));
+          var valid = true;
+          for (var j = 0; j < wholeBytes; j++) {
+            if (hash[j] !== 0) { valid = false; break; }
+          }
+          if (valid && (!halfByte || (hash[wholeBytes] & 240) === 0)) return String(nonce);
+        }
+        if (report) report(nonce);
+        await new Promise(function (resolve) { setTimeout(resolve, 0); });
+      }
+      return null;
+    }
+
+    (function () {
+      var SEED = "__SEED__";
+      var DIFFICULTY = __DIFFICULTY__;
+      var seed = SEED;
+      var difficulty = DIFFICULTY;
+      var widget = document.getElementById('widget');
+      var state = document.getElementById('state');
+      var spinner = document.getElementById('spinner');
+      var icon = document.getElementById('icon');
+      var retry = document.getElementById('retry');
+      var started = Date.now();
+      var active = true;
+      var computing = true;
+      var fallbackStarted = false;
+      var worker = null;
+      var workerURL = null;
+      var timer = null;
+      var controller = null;
+      var lastProgress = 0;
+
+      function stopWorker() {
+        if (worker) { worker.terminate(); worker = null; }
+        if (workerURL) { URL.revokeObjectURL(workerURL); workerURL = null; }
+      }
+      function cleanup() {
+        stopWorker();
+        clearTimeout(timer);
+        if (controller) { controller.abort(); controller = null; }
+      }
+      function fail(message) {
+        if (!active) return;
+        active = false;
+        cleanup();
+        widget.className = 'widget is-error';
+        icon.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none">' +
+          '<path d="M12 3 L21 20 H3 Z" fill="#bd2426"/>' +
+          '<path d="M12 9 V14" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>' +
+          '<circle cx="12" cy="17" r="1.15" fill="#fff"/></svg>';
+        state.className = 'widget-label is-error';
+        state.textContent = message;
+        retry.hidden = false;
+      }
+      function progress(count) {
+        if (!active || !computing || Date.now() - lastProgress < 200) return;
+        lastProgress = Date.now();
+        state.textContent = '正在验证…';
+      }
+      async function submit(nonce) {
+        if (!active || !computing || nonce === null) return;
+        computing = false;
+        stopWorker();
+        clearTimeout(timer);
+        state.textContent = '正在确认验证结果…';
+        controller = new AbortController();
+        timer = setTimeout(function () { fail('网络请求超时，请重新验证。'); }, 8000);
+        try {
+          var response = await fetch('/ses/ok', {
+            method: 'POST', credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            signal: controller.signal,
+            body: JSON.stringify({ seed: seed, nonce: nonce })
+          });
+          if (!active) return;
+          if (!response.ok) {
+            // PoW failed (pow_failed, 403): the server has set the failed cookie,
+            // so reload the same URL. The gateway then inlines the safe page contents here (no redirect).
+            if (response.status === 403) {
+              active = false;
+              cleanup();
+              location.reload();
+              return;
+            }
+            fail(response.status === 400 ? '验证已过期或无效，请重新验证。' : '验证未通过，请重新验证。');
+            return;
+          }
+          active = false;
+          cleanup();
+          // Show success before continuing to the requested page.
+          widget.className = 'widget is-done';
+          icon.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none">' +
+            '<circle cx="12" cy="12" r="11" fill="#00a854"/>' +
+            '<path d="M7 12.5 L10.5 16 L17 8.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+          state.className = 'widget-label is-done';
+          state.textContent = '验证成功，正在进入站点…';
+          setTimeout(function () { location.reload(); }, 700);
+        } catch (error) {
+          fail('网络连接失败，请重新验证。');
+        }
+      }
+      function fallback() {
+        if (!active || !computing || fallbackStarted) return;
+        fallbackStarted = true;
+        stopWorker();
+        solve(seed, difficulty, progress, function () { return !active; })
+          .then(submit).catch(function () { fail('浏览器无法完成验证，请升级浏览器后重试。'); });
+      }
+      retry.addEventListener('click', function () { location.reload(); });
+      window.addEventListener('pagehide', function () { active = false; cleanup(); });
+      window.addEventListener('pageshow', function (event) { if (event.persisted) location.reload(); });
+      if (!window.isSecureContext || !window.crypto || !crypto.subtle || !window.TextEncoder || !window.AbortController) {
+        fail('当前浏览器无法执行安全验证，请使用 HTTPS 和最新版浏览器。');
+        return;
+      }
+      if (!Number.isInteger(difficulty) || difficulty < 1 || difficulty > 64) {
+        fail('验证配置无效，请联系站点管理员。');
+        return;
+      }
+      timer = setTimeout(function () { fail('验证计算超时，请重新验证。'); }, 30000);
+      try {
+        if (!window.Worker) { fallback(); return; }
+        var source = 'var solve = ' + solve.toString() + ';' +
+          'self.onmessage = function (event) {' +
+          'solve(event.data.seed, event.data.difficulty,' +
+          'function(count){ self.postMessage({type:"progress",count:count}); },' +
+          'function(){ return false; })' +
+          '.then(function(nonce){ self.postMessage({type:"solved",nonce:nonce}); })' +
+          '.catch(function(){ self.postMessage({type:"error"}); }); };';
+        workerURL = URL.createObjectURL(new Blob([source], { type: 'text/javascript' }));
+        worker = new Worker(workerURL);
+        worker.onmessage = function (event) {
+          if (event.data.type === 'progress') progress(event.data.count);
+          else if (event.data.type === 'solved') submit(event.data.nonce);
+          else if (event.data.type === 'error') fallback();
+        };
+        worker.onerror = function (event) { event.preventDefault(); fallback(); };
+        worker.postMessage({ seed: seed, difficulty: difficulty });
+      } catch (error) { fallback(); }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,638 @@
+{
+    "shipping-labels/label-01.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-01-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3912
+            },
+            {
+                "file": "shipping-labels/label-01-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 9804
+            },
+            {
+                "file": "shipping-labels/label-01-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 16158
+            },
+            {
+                "file": "shipping-labels/label-01-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 21898
+            },
+            {
+                "file": "shipping-labels/label-01-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 27656
+            },
+            {
+                "file": "shipping-labels/label-01-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 31316
+            }
+        ]
+    },
+    "shipping-labels/label-02.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-02-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 2028
+            },
+            {
+                "file": "shipping-labels/label-02-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 5064
+            },
+            {
+                "file": "shipping-labels/label-02-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 9702
+            },
+            {
+                "file": "shipping-labels/label-02-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 14854
+            },
+            {
+                "file": "shipping-labels/label-02-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 20370
+            },
+            {
+                "file": "shipping-labels/label-02-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 24306
+            }
+        ]
+    },
+    "shipping-labels/label-03.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-03-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3024
+            },
+            {
+                "file": "shipping-labels/label-03-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 8110
+            },
+            {
+                "file": "shipping-labels/label-03-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 14762
+            },
+            {
+                "file": "shipping-labels/label-03-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 22658
+            },
+            {
+                "file": "shipping-labels/label-03-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 30682
+            },
+            {
+                "file": "shipping-labels/label-03-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 36604
+            }
+        ]
+    },
+    "shipping-labels/label-04.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-04-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3112
+            },
+            {
+                "file": "shipping-labels/label-04-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 8306
+            },
+            {
+                "file": "shipping-labels/label-04-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 14732
+            },
+            {
+                "file": "shipping-labels/label-04-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 22578
+            },
+            {
+                "file": "shipping-labels/label-04-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 30704
+            },
+            {
+                "file": "shipping-labels/label-04-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 36242
+            }
+        ]
+    },
+    "shipping-labels/label-05.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-05-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3430
+            },
+            {
+                "file": "shipping-labels/label-05-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 8534
+            },
+            {
+                "file": "shipping-labels/label-05-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 14674
+            },
+            {
+                "file": "shipping-labels/label-05-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 22248
+            },
+            {
+                "file": "shipping-labels/label-05-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 30288
+            },
+            {
+                "file": "shipping-labels/label-05-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 36818
+            }
+        ]
+    },
+    "shipping-labels/label-06.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-06-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3988
+            },
+            {
+                "file": "shipping-labels/label-06-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 10580
+            },
+            {
+                "file": "shipping-labels/label-06-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 19024
+            },
+            {
+                "file": "shipping-labels/label-06-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 27940
+            },
+            {
+                "file": "shipping-labels/label-06-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 38084
+            },
+            {
+                "file": "shipping-labels/label-06-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 44684
+            }
+        ]
+    },
+    "shipping-labels/label-07.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-07-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3074
+            },
+            {
+                "file": "shipping-labels/label-07-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 8210
+            },
+            {
+                "file": "shipping-labels/label-07-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 14674
+            },
+            {
+                "file": "shipping-labels/label-07-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 22422
+            },
+            {
+                "file": "shipping-labels/label-07-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 30546
+            },
+            {
+                "file": "shipping-labels/label-07-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 36442
+            }
+        ]
+    },
+    "shipping-labels/label-08.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-08-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 2752
+            },
+            {
+                "file": "shipping-labels/label-08-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 7410
+            },
+            {
+                "file": "shipping-labels/label-08-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 13228
+            },
+            {
+                "file": "shipping-labels/label-08-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 19722
+            },
+            {
+                "file": "shipping-labels/label-08-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 27216
+            },
+            {
+                "file": "shipping-labels/label-08-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 32356
+            }
+        ]
+    },
+    "shipping-labels/label-09.jpg": {
+        "width": 900,
+        "height": 900,
+        "variants": [
+            {
+                "file": "shipping-labels/label-09-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 2962
+            },
+            {
+                "file": "shipping-labels/label-09-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 8000
+            },
+            {
+                "file": "shipping-labels/label-09-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 14930
+            },
+            {
+                "file": "shipping-labels/label-09-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 22480
+            },
+            {
+                "file": "shipping-labels/label-09-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 31180
+            },
+            {
+                "file": "shipping-labels/label-09-perf-900.webp",
+                "width": 900,
+                "height": 900,
+                "bytes": 38080
+            }
+        ]
+    },
+    "images/kamagra-pack.png": {
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+            {
+                "file": "images/kamagra-pack-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 7452
+            },
+            {
+                "file": "images/kamagra-pack-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 20732
+            },
+            {
+                "file": "images/kamagra-pack-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 36862
+            },
+            {
+                "file": "images/kamagra-pack-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 56488
+            },
+            {
+                "file": "images/kamagra-pack-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 76758
+            },
+            {
+                "file": "images/kamagra-pack-perf-1024.webp",
+                "width": 1024,
+                "height": 1024,
+                "bytes": 96512
+            }
+        ]
+    },
+    "images/moment-dark.jpg": {
+        "width": 1280,
+        "height": 720,
+        "variants": [
+            {
+                "file": "images/moment-dark-perf-160.webp",
+                "width": 160,
+                "height": 90,
+                "bytes": 1290
+            },
+            {
+                "file": "images/moment-dark-perf-320.webp",
+                "width": 320,
+                "height": 180,
+                "bytes": 3352
+            },
+            {
+                "file": "images/moment-dark-perf-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 6218
+            },
+            {
+                "file": "images/moment-dark-perf-640.webp",
+                "width": 640,
+                "height": 360,
+                "bytes": 9978
+            },
+            {
+                "file": "images/moment-dark-perf-800.webp",
+                "width": 800,
+                "height": 450,
+                "bytes": 14066
+            },
+            {
+                "file": "images/moment-dark-perf-1024.webp",
+                "width": 1024,
+                "height": 576,
+                "bytes": 20766
+            },
+            {
+                "file": "images/moment-dark-perf-1280.webp",
+                "width": 1280,
+                "height": 720,
+                "bytes": 29242
+            }
+        ]
+    },
+    "images/moment-close.jpg": {
+        "width": 864,
+        "height": 1152,
+        "variants": [
+            {
+                "file": "images/moment-close-perf-160.webp",
+                "width": 160,
+                "height": 213,
+                "bytes": 1860
+            },
+            {
+                "file": "images/moment-close-perf-320.webp",
+                "width": 320,
+                "height": 427,
+                "bytes": 4702
+            },
+            {
+                "file": "images/moment-close-perf-480.webp",
+                "width": 480,
+                "height": 640,
+                "bytes": 8518
+            },
+            {
+                "file": "images/moment-close-perf-640.webp",
+                "width": 640,
+                "height": 853,
+                "bytes": 13294
+            },
+            {
+                "file": "images/moment-close-perf-800.webp",
+                "width": 800,
+                "height": 1067,
+                "bytes": 18358
+            },
+            {
+                "file": "images/moment-close-perf-864.webp",
+                "width": 864,
+                "height": 1152,
+                "bytes": 21098
+            }
+        ]
+    },
+    "images/gallery-box.jpg": {
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+            {
+                "file": "images/gallery-box-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 4064
+            },
+            {
+                "file": "images/gallery-box-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 11850
+            },
+            {
+                "file": "images/gallery-box-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 21092
+            },
+            {
+                "file": "images/gallery-box-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 31594
+            },
+            {
+                "file": "images/gallery-box-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 41976
+            },
+            {
+                "file": "images/gallery-box-perf-1024.webp",
+                "width": 1024,
+                "height": 1024,
+                "bytes": 57658
+            }
+        ]
+    },
+    "images/gallery-pack.jpg": {
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+            {
+                "file": "images/gallery-pack-perf-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 5648
+            },
+            {
+                "file": "images/gallery-pack-perf-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 17210
+            },
+            {
+                "file": "images/gallery-pack-perf-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 32178
+            },
+            {
+                "file": "images/gallery-pack-perf-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 48116
+            },
+            {
+                "file": "images/gallery-pack-perf-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 65538
+            },
+            {
+                "file": "images/gallery-pack-perf-1024.webp",
+                "width": 1024,
+                "height": 1024,
+                "bytes": 93446
+            }
+        ]
+    },
+    "images/gallery-stock.jpg": {
+        "width": 1024,
+        "height": 985,
+        "variants": [
+            {
+                "file": "images/gallery-stock-perf-160.webp",
+                "width": 160,
+                "height": 154,
+                "bytes": 7674
+            },
+            {
+                "file": "images/gallery-stock-perf-320.webp",
+                "width": 320,
+                "height": 308,
+                "bytes": 24894
+            },
+            {
+                "file": "images/gallery-stock-perf-480.webp",
+                "width": 480,
+                "height": 462,
+                "bytes": 48802
+            },
+            {
+                "file": "images/gallery-stock-perf-640.webp",
+                "width": 640,
+                "height": 616,
+                "bytes": 79168
+            },
+            {
+                "file": "images/gallery-stock-perf-800.webp",
+                "width": 800,
+                "height": 770,
+                "bytes": 111778
+            },
+            {
+                "file": "images/gallery-stock-perf-1024.webp",
+                "width": 1024,
+                "height": 985,
+                "bytes": 166694
+            }
+        ]
+    }
+}

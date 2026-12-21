@@ -1,0 +1,12 @@
+name = "traffic-router"
+main = "src/index.ts"
+compatibility_date = "2026-10-15"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "MANIFESTS"
+id = "replace-with-production-kv-id"
+preview_id = "replace-with-preview-kv-id"
+
+[vars]
+# Set ROUTE_SECRET with `wrangler secret put ROUTE_SECRET`.

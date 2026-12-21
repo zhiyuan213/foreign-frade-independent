@@ -1,0 +1,386 @@
+{
+    "city-briefcase.jpg": {
+        "width": 1000,
+        "height": 1000,
+        "variants": [
+            {
+                "file": "city-briefcase-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 4236
+            },
+            {
+                "file": "city-briefcase-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 14116
+            },
+            {
+                "file": "city-briefcase-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 36076
+            },
+            {
+                "file": "city-briefcase-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 71256
+            },
+            {
+                "file": "city-briefcase-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 117122
+            },
+            {
+                "file": "city-briefcase-1000.webp",
+                "width": 1000,
+                "height": 1000,
+                "bytes": 200188
+            }
+        ]
+    },
+    "convertible-carry.gif": {
+        "width": 800,
+        "height": 1275,
+        "variants": [
+            {
+                "file": "convertible-carry-160.webp",
+                "width": 160,
+                "height": 255,
+                "bytes": 6356
+            },
+            {
+                "file": "convertible-carry-320.webp",
+                "width": 320,
+                "height": 510,
+                "bytes": 20226
+            },
+            {
+                "file": "convertible-carry-480.webp",
+                "width": 480,
+                "height": 765,
+                "bytes": 44634
+            },
+            {
+                "file": "convertible-carry-640.webp",
+                "width": 640,
+                "height": 1020,
+                "bytes": 77092
+            },
+            {
+                "file": "convertible-carry-800.webp",
+                "width": 800,
+                "height": 1275,
+                "bytes": 121598
+            }
+        ]
+    },
+    "convertible-front.jpg": {
+        "width": 800,
+        "height": 800,
+        "variants": [
+            {
+                "file": "convertible-front-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 3912
+            },
+            {
+                "file": "convertible-front-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 13254
+            },
+            {
+                "file": "convertible-front-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 31594
+            },
+            {
+                "file": "convertible-front-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 58560
+            },
+            {
+                "file": "convertible-front-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 94750
+            }
+        ]
+    },
+    "convertible-scale.jpg": {
+        "width": 800,
+        "height": 609,
+        "variants": [
+            {
+                "file": "convertible-scale-160.webp",
+                "width": 160,
+                "height": 122,
+                "bytes": 3258
+            },
+            {
+                "file": "convertible-scale-320.webp",
+                "width": 320,
+                "height": 244,
+                "bytes": 9698
+            },
+            {
+                "file": "convertible-scale-480.webp",
+                "width": 480,
+                "height": 365,
+                "bytes": 20246
+            },
+            {
+                "file": "convertible-scale-640.webp",
+                "width": 640,
+                "height": 487,
+                "bytes": 34458
+            },
+            {
+                "file": "convertible-scale-800.webp",
+                "width": 800,
+                "height": 609,
+                "bytes": 52120
+            }
+        ]
+    },
+    "convertible-size.gif": {
+        "width": 800,
+        "height": 905,
+        "variants": [
+            {
+                "file": "convertible-size-160.webp",
+                "width": 160,
+                "height": 181,
+                "bytes": 6204
+            },
+            {
+                "file": "convertible-size-320.webp",
+                "width": 320,
+                "height": 362,
+                "bytes": 21380
+            },
+            {
+                "file": "convertible-size-480.webp",
+                "width": 480,
+                "height": 543,
+                "bytes": 43274
+            },
+            {
+                "file": "convertible-size-640.webp",
+                "width": 640,
+                "height": 724,
+                "bytes": 70178
+            },
+            {
+                "file": "convertible-size-800.webp",
+                "width": 800,
+                "height": 905,
+                "bytes": 102904
+            }
+        ]
+    },
+    "explorer-bag.jpg": {
+        "width": 1600,
+        "height": 1600,
+        "variants": [
+            {
+                "file": "explorer-bag-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 4478
+            },
+            {
+                "file": "explorer-bag-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 13830
+            },
+            {
+                "file": "explorer-bag-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 30334
+            },
+            {
+                "file": "explorer-bag-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 55048
+            },
+            {
+                "file": "explorer-bag-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 89678
+            },
+            {
+                "file": "explorer-bag-1024.webp",
+                "width": 1024,
+                "height": 1024,
+                "bytes": 156268
+            },
+            {
+                "file": "explorer-bag-1280.webp",
+                "width": 1280,
+                "height": 1280,
+                "bytes": 261934
+            },
+            {
+                "file": "explorer-bag-1600.webp",
+                "width": 1600,
+                "height": 1600,
+                "bytes": 446014
+            }
+        ]
+    },
+    "heritage-briefcase.jpg": {
+        "width": 1600,
+        "height": 1600,
+        "variants": [
+            {
+                "file": "heritage-briefcase-160.webp",
+                "width": 160,
+                "height": 160,
+                "bytes": 5954
+            },
+            {
+                "file": "heritage-briefcase-320.webp",
+                "width": 320,
+                "height": 320,
+                "bytes": 19252
+            },
+            {
+                "file": "heritage-briefcase-480.webp",
+                "width": 480,
+                "height": 480,
+                "bytes": 40568
+            },
+            {
+                "file": "heritage-briefcase-640.webp",
+                "width": 640,
+                "height": 640,
+                "bytes": 69920
+            },
+            {
+                "file": "heritage-briefcase-800.webp",
+                "width": 800,
+                "height": 800,
+                "bytes": 107576
+            },
+            {
+                "file": "heritage-briefcase-1024.webp",
+                "width": 1024,
+                "height": 1024,
+                "bytes": 165124
+            },
+            {
+                "file": "heritage-briefcase-1280.webp",
+                "width": 1280,
+                "height": 1280,
+                "bytes": 246158
+            },
+            {
+                "file": "heritage-briefcase-1600.webp",
+                "width": 1600,
+                "height": 1600,
+                "bytes": 353126
+            }
+        ]
+    },
+    "jelly-bag-logo-transparent.png": {
+        "width": 1518,
+        "height": 1036,
+        "variants": [
+            {
+                "file": "jelly-bag-logo-transparent-160.webp",
+                "width": 160,
+                "height": 109,
+                "bytes": 6894
+            },
+            {
+                "file": "jelly-bag-logo-transparent-320.webp",
+                "width": 320,
+                "height": 218,
+                "bytes": 16000
+            },
+            {
+                "file": "jelly-bag-logo-transparent-480.webp",
+                "width": 480,
+                "height": 328,
+                "bytes": 27278
+            },
+            {
+                "file": "jelly-bag-logo-transparent-640.webp",
+                "width": 640,
+                "height": 437,
+                "bytes": 39766
+            },
+            {
+                "file": "jelly-bag-logo-transparent-800.webp",
+                "width": 800,
+                "height": 546,
+                "bytes": 55080
+            },
+            {
+                "file": "jelly-bag-logo-transparent-1024.webp",
+                "width": 1024,
+                "height": 699,
+                "bytes": 79014
+            },
+            {
+                "file": "jelly-bag-logo-transparent-1280.webp",
+                "width": 1280,
+                "height": 874,
+                "bytes": 109756
+            },
+            {
+                "file": "jelly-bag-logo-transparent-1518.webp",
+                "width": 1518,
+                "height": 1036,
+                "bytes": 141194
+            }
+        ]
+    },
+    "jelly-bag-logo.jpg": {
+        "width": 678,
+        "height": 463,
+        "variants": [
+            {
+                "file": "jelly-bag-logo-160.webp",
+                "width": 160,
+                "height": 109,
+                "bytes": 2732
+            },
+            {
+                "file": "jelly-bag-logo-320.webp",
+                "width": 320,
+                "height": 219,
+                "bytes": 5578
+            },
+            {
+                "file": "jelly-bag-logo-480.webp",
+                "width": 480,
+                "height": 328,
+                "bytes": 9060
+            },
+            {
+                "file": "jelly-bag-logo-640.webp",
+                "width": 640,
+                "height": 437,
+                "bytes": 13358
+            },
+            {
+                "file": "jelly-bag-logo-678.webp",
+                "width": 678,
+                "height": 463,
+                "bytes": 15346
+            }
+        ]
+    }
+}

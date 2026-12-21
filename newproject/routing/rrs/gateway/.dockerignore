@@ -1,0 +1,5 @@
+.git
+data/raw
+logs
+coverage.out
+data/update-history

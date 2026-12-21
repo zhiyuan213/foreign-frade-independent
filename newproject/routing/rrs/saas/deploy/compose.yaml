@@ -1,0 +1,62 @@
+name: rrs-saas-production
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    mem_limit: 192m
+    cpus: 0.5
+    command: ['postgres', '-c', 'shared_buffers=32MB', '-c', 'max_connections=30']
+    environment:
+      POSTGRES_DB: rrs_saas
+      POSTGRES_USER: rrs
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?required}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U rrs -d rrs_saas']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    logging:
+      options: {max-size: '10m', max-file: '3'}
+
+  control:
+    build:
+      context: ..
+      args:
+        VITE_REGISTRATION_ENABLED: ${VITE_REGISTRATION_ENABLED:-false}
+        VITE_REGISTRATION_MODE: ${VITE_REGISTRATION_MODE:-}
+        VITE_DEPLOYMENT_ENV: ${VITE_DEPLOYMENT_ENV:-hosted}
+    restart: unless-stopped
+    mem_limit: 192m
+    cpus: 0.75
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgres://rrs:${DB_PASSWORD}@postgres:5432/rrs_saas?sslmode=disable
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?required}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?required}
+      BASE_URL: ${SAAS_BASE_URL:?required}
+      LISTEN_ADDR: ':8090'
+      WEB_DIR: /app/web
+      REQUIRE_SECURE_COOKIE: ${REQUIRE_SECURE_COOKIE:-true}
+      DISABLE_REGISTRATION: ${DISABLE_REGISTRATION:-true}
+      REGISTRATION_CODE: ${REGISTRATION_CODE:-}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      GOMEMLIMIT: 160MiB
+    ports:
+      - '127.0.0.1:8090:8090'
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:8090/healthz']
+      interval: 15s
+      timeout: 3s
+      retries: 5
+    logging:
+      options: {max-size: '10m', max-file: '3'}
+
+volumes:
+  pgdata:

@@ -1,0 +1,47 @@
+.oz-recent-purchase{
+  display:block;
+  order:3; /* same band as .pack-label; tip mounts before it in DOM */
+  margin:4px 0 0;
+  padding:0;
+  border-radius:8px;
+  background:#e8efe0;
+  color:#102a22;
+  font-size:14px;
+  line-height:1.35;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+.oz-recent-purchase__viewport{
+  height:44px;
+  overflow:hidden;
+}
+.oz-recent-purchase__track{
+  will-change:transform;
+  transform:translate3d(0,0,0);
+}
+.oz-recent-purchase__row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  height:44px;
+  padding:0 12px;
+  box-sizing:border-box;
+}
+.oz-recent-purchase__flag{
+  flex:0 0 auto;
+  font-size:18px;
+  line-height:1;
+}
+.oz-recent-purchase__text{
+  min-width:0;
+  margin:0;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+@media (max-width:600px){
+  .oz-recent-purchase{font-size:13px}
+  .oz-recent-purchase__viewport,
+  .oz-recent-purchase__row{height:40px}
+  .oz-recent-purchase__row{padding:0 10px}
+}

@@ -1,0 +1,56 @@
+name: ${COMPOSE_PROJECT_NAME:-rrs-saas-local}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: rrs_saas
+      POSTGRES_USER: rrs
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run scripts/init-site.py first}
+    ports:
+      - '127.0.0.1:15432:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U rrs -d rrs_saas']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  mailpit:
+    image: axllent/mailpit:v1.27
+    ports:
+      - '127.0.0.1:18025:8025'
+      - '127.0.0.1:11025:1025'
+
+  control:
+    build:
+      context: .
+      args:
+        VITE_REGISTRATION_ENABLED: ${VITE_REGISTRATION_ENABLED:-false}
+        VITE_REGISTRATION_MODE: ${VITE_REGISTRATION_MODE:-}
+        VITE_DEPLOYMENT_ENV: ${VITE_DEPLOYMENT_ENV:-local}
+    env_file:
+      - .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mailpit:
+        condition: service_started
+    environment:
+      DATABASE_URL: postgres://rrs:${DB_PASSWORD}@postgres:5432/rrs_saas?sslmode=disable
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      BASE_URL: http://127.0.0.1:8090
+      LISTEN_ADDR: ':8090'
+      SMTP_HOST: mailpit:1025
+      SMTP_FROM: noreply@example.test
+      WEB_DIR: /app/web
+      REQUIRE_SECURE_COOKIE: 'false'
+      TRUST_PROXY: 'false'
+    ports:
+      - '127.0.0.1:8090:8090'
+    restart: unless-stopped
+
+volumes:
+  pgdata:

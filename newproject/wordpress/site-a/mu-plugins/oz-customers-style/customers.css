@@ -1,0 +1,61 @@
+.woocommerce-admin-page__customers .woocommerce-layout__main {
+    --customer-ink: #20352f;
+    --customer-accent: #166650;
+    --customer-border: #d7e2dd;
+}
+.woocommerce-admin-page__customers .woocommerce-filters-label {
+    color: #465c52;
+    font-weight: 600;
+}
+.woocommerce-admin-page__customers .woocommerce-report-table {
+    border: 1px solid var(--customer-border);
+    border-radius: 8px;
+    background: #fff;
+}
+.woocommerce-admin-page__customers .woocommerce-report-table .components-card__header {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding: 14px 18px;
+}
+.woocommerce-admin-page__customers .woocommerce-table__table {
+    max-width: 100%;
+    overflow-x: auto;
+    isolation: isolate;
+}
+.woocommerce-admin-page__customers .woocommerce-table__table table { border-spacing: 0; }
+.woocommerce-admin-page__customers .woocommerce-table__table .woocommerce-table__header {
+    color: #30483f;
+    background: #edf3f0;
+    border-bottom: 1px solid var(--customer-border);
+}
+.woocommerce-admin-page__customers .woocommerce-table__table .woocommerce-table__item {
+    background: #fff;
+    color: var(--customer-ink);
+    border-bottom: 1px solid #e6ece8;
+    vertical-align: middle;
+}
+.woocommerce-admin-page__customers .woocommerce-table__table tr:hover .woocommerce-table__item { background: #f3f8f5; }
+.woocommerce-admin-page__customers .woocommerce-table__table tr > th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    box-shadow: inset -1px 0 var(--customer-border);
+}
+.woocommerce-admin-page__customers .woocommerce-table__table .woocommerce-table__item a { color: var(--customer-accent); }
+.woocommerce-admin-page__customers .woocommerce-table__item:first-child { font-weight: 600; }
+.woocommerce-admin-page__customers .woocommerce-table__table .is-numeric {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.woocommerce-admin-page__customers .woocommerce-table__summary {
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    background: #f5f8f6;
+}
+.woocommerce-admin-page__customers .woocommerce-table__summary-value { color: var(--customer-ink); font-variant-numeric: tabular-nums; }
+@media (max-width: 782px) {
+    .woocommerce-admin-page__customers .woocommerce-report-table .components-card__header { padding: 10px 12px; }
+    .woocommerce-admin-page__customers .woocommerce-table__actions { flex-wrap: wrap; max-width: 100%; }
+    .woocommerce-admin-page__customers .woocommerce-table__summary { padding-inline: 12px; }
+}

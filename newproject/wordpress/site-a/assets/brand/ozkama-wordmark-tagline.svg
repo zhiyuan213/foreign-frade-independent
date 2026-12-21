@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="112" viewBox="0 0 540 112" role="img" aria-label="OZKAMA – Harder.Stronger.Longer.">
+  <g fill="#D5A129" transform="translate(144 -79) scale(-1 1)">
+    <ellipse cx="93.5" cy="95" rx="8" ry="8.4"/>
+    <path d="M108.6 116.8C97.7 104.1 84.9 104.9 76.4 112.6C60.7 127.2 69.6 164.9 96.7 184.6C82.3 163.4 76.5 143 82.6 128.6C87 118.5 96.9 113.5 108.6 116.8Z"/>
+    <ellipse cx="132.1" cy="116" rx="6.5" ry="7.4"/>
+    <path d="M110.7 133.2C117 122.3 128.4 122.3 133.9 129.2C143.4 141.3 132.9 167.5 113.4 180.7C125.2 162.7 129.9 145.9 124.5 136.7C121.5 131.4 116.5 130.6 110.7 133.2Z"/>
+  </g>
+  <text x="94" y="73" fill="#FFF8EB" font-family="Georgia, Times New Roman, serif" font-size="94" font-weight="700" textLength="436" lengthAdjust="spacingAndGlyphs">OZKAMA</text>
+  <text x="98" y="103" fill="#F4E9D6" font-family="Arial, sans-serif" font-size="29" letter-spacing="1.4">Harder.Stronger.Longer.</text>
+</svg>

@@ -1,0 +1,82 @@
+.oz-track {
+  background: #f2efe7;
+  color: #102a22;
+  padding: clamp(28px, 6vw, 72px) 16px;
+  min-height: 55vh;
+}
+.oz-track-wrap { max-width: 760px; margin-inline: auto; }
+.oz-track-heading, .oz-track-order-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+}
+.oz-track-heading { margin-bottom: 20px; }
+.oz-track h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1; }
+.oz-track h2 { font-size: 24px; margin-bottom: 12px; }
+.oz-track h3 { font-size: 24px; }
+.oz-track :is(h1,h3,p,dl,dd) { margin: 0; }
+.oz-track p { line-height: 1.45; overflow-wrap: anywhere; }
+.oz-track-orders { display: grid; gap: 14px; }
+.oz-track-card {
+  padding: clamp(16px, 4vw, 28px);
+  background: #fffefa;
+  border: 1px solid #d9ded1;
+  border-radius: 14px;
+}
+.oz-track-order-head { margin-bottom: 15px; }
+.oz-track-order-head p, .oz-track-shipment p, .oz-track-shipment dt { color: #46594e; }
+.oz-track-status {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #e8eee5;
+  font-weight: 700;
+}
+.oz-track-status[data-status="completed"] { background: #d4e8d5; }
+.oz-track-status:is([data-status="pending"], [data-status="on-hold"]) { background: #f6e8c8; }
+.oz-track-status:is([data-status="failed"], [data-status="cancelled"], [data-status="refunded"]) { background: #f2e2de; }
+.oz-track-shipment {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #edf1e9;
+}
+.oz-track-shipment dl { display: flex; flex-wrap: wrap; gap: 8px 24px; min-width: 0; }
+.oz-track-shipment dd { font-weight: 700; overflow-wrap: anywhere; }
+.oz-track-entry { max-width: 520px; }
+.oz-track form { display: grid; gap: 10px; margin-top: 18px; }
+.oz-track input:not([type="hidden"]) {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1px solid #839288;
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+}
+.oz-track .oz-track-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #102a22;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.oz-track .oz-track-button:hover { background: #23483b; }
+.oz-track-alternatives { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; }
+.oz-track-alternatives button { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
+.oz-track :is(.oz-track-heading a, .oz-track-alternatives a, .oz-track-alternatives button) { color: #23483b; text-decoration: underline; }
+.oz-track p.oz-track-error { margin-bottom: 12px; padding: 10px 14px; border-radius: 8px; background: #f2e2de; color: #752e29; }

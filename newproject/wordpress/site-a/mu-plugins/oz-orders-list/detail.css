@@ -1,0 +1,70 @@
+#wpbody-content #order_data { padding: 18px 20px 22px; }
+#wpbody-content #order_data h2 { color: #20352f; font-size: 22px; line-height: 1.3; }
+#wpbody-content #order_data { container: order-info / inline-size; }
+#wpbody-content #order_data .order_data_column_container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+#wpbody-content #order_data .order_data_column_container::before,
+#wpbody-content #order_data .order_data_column_container::after { display: none; }
+#wpbody-content #order_data .order_data_column {
+    box-sizing: border-box;
+    float: none;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 14px;
+    border: 1px solid #dbe5df;
+    border-radius: 6px;
+    background: white;
+    overflow-wrap: anywhere;
+}
+#wpbody-content #order_data .order_data_column > h3 {
+    margin: 0 0 12px;
+    padding: 0 0 10px;
+    border-bottom: 1px solid #dbe5df;
+    color: #245d4a;
+    font-size: 15px;
+    line-height: 22px;
+}
+#wpbody-content #order_data .order_data_column .address p { line-height: 1.6; margin: 0 0 10px; }
+#wpbody-content #order_data .order_data_column .address p:last-child { margin-bottom: 0; }
+#wpbody-content #order_data .order_data_column .form-field {
+    float: none;
+    width: 100%;
+    margin: 0 0 10px;
+}
+#wpbody-content #order_data .order_data_column :is(input, select, textarea) { box-sizing: border-box; max-width: 100%; }
+#wpbody-content #order_data .form-field-wide input.date-picker { width: 8em; margin-right: 2px; }
+#wpbody-content #order_data .form-field-wide :is(input.hour, input.minute) { width: 3.4em; }
+@container order-info (max-width: 839px) {
+    #wpbody-content #order_data .order_data_column_container { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #wpbody-content #order_data .order_data_column_general { grid-column: 1 / -1; }
+}
+@container order-info (max-width: 519px) {
+    #wpbody-content #order_data .order_data_column_container { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+#wpbody-content #woocommerce-order-items .woocommerce_order_items thead th {
+    color: #30483f;
+    background: #edf3f0;
+}
+#wpbody-content #woocommerce-order-items .woocommerce_order_items .item > td { vertical-align: middle; }
+#wpbody-content #woocommerce-order-items .wc-order-item-thumbnail {
+    width: 56px;
+    height: 56px;
+    border: 1px solid #dbe5df;
+    border-radius: 6px;
+    background: white;
+    overflow: hidden;
+}
+#wpbody-content #woocommerce-order-items .wc-order-item-thumbnail img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#wpbody-content #woocommerce-order-items .wc-order-item-name { color: #166650; font-weight: 600; }
+#wpbody-content #woocommerce-order-items :is(.line_cost,.wc-order-totals) { font-variant-numeric: tabular-nums; }
+#wpbody-content #woocommerce-order-items .wc-order-totals .amount { color: #20352f; font-weight: 600; }
+@media (max-width: 782px) {
+    #wpbody-content #order_data { padding-inline: 10px; }
+    #wpbody-content #woocommerce-order-items .woocommerce_order_items_wrapper { overflow-x: auto; }
+    #wpbody-content #woocommerce-order-items .wc-order-item-thumbnail { width: 42px; height: 42px; }
+}

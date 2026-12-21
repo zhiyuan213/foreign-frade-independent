@@ -1,0 +1,17 @@
+name: ${COMPOSE_PROJECT_NAME:-rrs-gateway}
+
+services:
+  gateway:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - '${GATEWAY_BIND:-127.0.0.1}:${GATEWAY_PORT:-8081}:8081'
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./data/l0:/app/data/l0:ro
+      - gateway_state:/app/state
+
+volumes:
+  gateway_state:

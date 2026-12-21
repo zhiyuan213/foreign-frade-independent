@@ -1,0 +1,116 @@
+/* The HPOS list and editor share a screen ID. Only the list has this form. */
+#wpbody-content .wrap:has(> #wc-orders-filter) {
+    --orders-ink: #20352f;
+    --orders-green: #166650;
+    --orders-line: #d7e2dd;
+}
+#wpbody-content .wrap:has(> #wc-orders-filter) > .subsubsub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 8px;
+    float: none;
+    padding: 10px 0;
+    margin: 10px 0 0;
+    border-bottom: 1px solid var(--orders-line);
+}
+#wpbody-content .wrap:has(> #wc-orders-filter) .subsubsub li { font-size: 0; }
+#wpbody-content .wrap:has(> #wc-orders-filter) .subsubsub a {
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+#wpbody-content .wrap:has(> #wc-orders-filter) .subsubsub a.current {
+    background: #dfefe7;
+    color: #145640;
+}
+#wpbody-content #wc-orders-filter .search-box {
+    position: static;
+    height: auto;
+    float: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 16px 0 0;
+}
+#wpbody-content #wc-orders-filter .search-box > :is(input,select) { margin: 0; }
+#wpbody-content #wc-orders-filter #search-submit {
+    background: var(--orders-green);
+    border-color: var(--orders-green);
+    color: white;
+}
+#wpbody-content #wc-orders-filter .tablenav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+    height: auto;
+    margin: 10px 0;
+}
+#wpbody-content #wc-orders-filter .tablenav .actions { padding: 0; }
+#wpbody-content #wc-orders-filter .tablenav-pages { margin: 0 0 0 auto; padding: 0; }
+#wpbody-content #wc-orders-filter table { border-color: var(--orders-line); }
+#wpbody-content #wc-orders-filter thead :is(th,td) { background: #edf3f0; color: var(--orders-ink); }
+#wpbody-content #wc-orders-filter thead th a { color: inherit; }
+#wpbody-content #wc-orders-filter tbody tr:hover { background: #f3f8f5; }
+#wpbody-content #wc-orders-filter .order-view { color: var(--orders-green); }
+#wpbody-content #wc-orders-filter td.column-ozpb_paid_site { overflow-wrap: anywhere; }
+#wpbody-content #wc-orders-filter td.column-ozpb_paid_site small { color: #52665e; }
+#wpbody-content #wc-orders-filter .column-order_total { font-variant-numeric: tabular-nums; }
+#wpbody-content #wc-orders-filter td.column-order_total .amount { font-weight: 650; color: var(--orders-ink); }
+@media (min-width: 783px) {
+    #wpbody-content #wc-orders-filter tbody :is(td,th) { vertical-align: middle; }
+    #wpbody-content #wc-orders-filter .column-order_total { text-align: right; }
+    #wpbody-content #wc-orders-filter .column-order_total a { justify-content: flex-end; }
+    #wpbody-content #wc-orders-filter .search-box input[type="search"] { width: min(320px,40vw); }
+}
+@media (max-width: 782px) {
+    #wpbody-content #wc-orders-filter .search-box input[type="search"] { flex: 1 1 100%; }
+    #wpbody-content #wc-orders-filter .tablenav-pages { max-width: 100%; }
+}
+
+/* Order badges in the list and order preview. */
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-pending {
+    background: #fff4ca; color: #8a5200; border: 1px solid #e9c85a;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-processing {
+    background: #d9f6ef; color: #086253; border: 1px solid #87cdbc;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-shipped {
+    background: #dcedff; color: #165596; border: 1px solid #9dc7ed;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-on-hold {
+    background: #ffead7; color: #903f0d; border: 1px solid #efb389;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-completed {
+    background: #e1f5d8; color: #31651d; border: 1px solid #a4cd90;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-cancelled {
+    background: #e9edf1; color: #464f5a; border: 1px solid #b7c0ca;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-refunded {
+    background: #f0e5ff; color: #693b94; border: 1px solid #c7a8e4;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-failed {
+    background: #ffe0e2; color: #9a2430; border: 1px solid #eaaaaf;
+}
+body.woocommerce_page_wc-orders :is(#wpbody-content, .wc-backbone-modal) mark.order-status.status-checkout-draft {
+    background: #f4efdf; color: #645430; border: 1px solid #d5c7a4;
+}
+
+/* List-only refinements; WooCommerce controls and actions remain intact. */
+#wpbody-content .wrap:has(> #wc-orders-filter) { max-width: 1500px; margin-right: 24px; }
+#wpbody-content .wrap:has(> #wc-orders-filter) > h1 { color: #15262e; font-weight: 600; padding: 16px 0 8px; }
+#wpbody-content .wrap:has(> #wc-orders-filter) > .subsubsub { gap: 4px; padding: 12px 0; }
+#wpbody-content .wrap:has(> #wc-orders-filter) .subsubsub a { display: inline-block; padding: 8px 12px; text-decoration: none; color: #425b55; }
+#wpbody-content #wc-orders-filter .search-box { padding: 16px; background: #fff; border: 1px solid #dfe8e4; border-bottom: 0; border-radius: 8px 8px 0 0; }
+#wpbody-content #wc-orders-filter .tablenav.top { margin: 0; padding: 8px 16px 16px; background: #fff; border-left: 1px solid #dfe8e4; border-right: 1px solid #dfe8e4; }
+#wpbody-content #wc-orders-filter table { box-shadow: none; }
+#wpbody-content #wc-orders-filter thead :is(th,td) { background: #f3f7f5; padding-top: 12px; padding-bottom: 12px; }
+#wpbody-content #wc-orders-filter tbody :is(td,th) { padding-top: 14px; padding-bottom: 14px; }
+#wpbody-content #wc-orders-filter :is(a,button,input,select):focus-visible { outline: 2px solid #176d5b; outline-offset: 2px; }
+@media (max-width: 782px) {
+    #wpbody-content .wrap:has(> #wc-orders-filter) { margin-right: 12px; }
+    #wpbody-content #wc-orders-filter .search-box { padding: 12px; }
+    #wpbody-content #wc-orders-filter .tablenav.top { padding: 8px 12px 12px; }
+}

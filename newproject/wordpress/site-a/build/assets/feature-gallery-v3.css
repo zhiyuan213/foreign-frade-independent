@@ -1,0 +1,42 @@
+#root .gallery > .feature-gallery-view {
+    grid-area: 1 / 1;
+    min-width: 0;
+}
+.feature-gallery-view > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    position: absolute;
+    inset: 0;
+    transition-duration: 360ms;
+    transition-timing-function: cubic-bezier(.25,.8,.25,1);
+}
+.feature-gallery-view {
+    position: relative;
+    align-self: start;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 8px;
+    touch-action: pan-y pinch-zoom;
+    user-select: none;
+    cursor: grab;
+}
+.feature-gallery-view:active { cursor: grabbing; }
+.feature-gallery-view:focus-visible { outline: 2px solid #17688f; }
+#root .gallery:has(> .feature-gallery-view) { grid-template-columns: minmax(0,1fr); }
+#root .gallery > .feature-gallery-view ~ .trust-strip {
+    grid-area: 2 / 1 / auto / -1;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-rows: auto;
+}
+@media (max-width: 600px) {
+    #root .gallery > .feature-gallery-view { grid-column: 1 / -1; }
+}
+@media (min-width: 601px) and (max-width: 760px) {
+    #root .gallery:has(> .trust-strip) > .feature-gallery-view { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .feature-gallery-view > img { transition-duration: 0s; }
+}

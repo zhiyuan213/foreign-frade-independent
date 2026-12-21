@@ -1,0 +1,12 @@
+<?php defined('ABSPATH') || exit; ?><!doctype html>
+<html <?php language_attributes(); ?>>
+<head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="<?php echo esc_url(get_template_directory_uri() . '/assets/favicon.svg?ver=' . filemtime(get_template_directory() . '/assets/favicon.svg')); ?>"><?php wp_head(); ?></head>
+<body <?php body_class(); ?>><?php wp_body_open(); ?>
+<?php if (!oz_is_ka_page() && !oz_is_sk_surface()) : $oz_brand = function_exists('oz_site_brand') ? oz_site_brand() : get_bloginfo('name'); $oz_tagline = function_exists('oz_site_config') ? trim((string) oz_site_config('tagline', get_bloginfo('description'))) : get_bloginfo('description'); ?>
+<a class="skip-link" href="#content"><?php esc_html_e('Skip to content', 'ozkamagra'); ?></a>
+<div class="topbar"><div class="container topbar-inner"><span><?php echo esc_html($oz_brand); ?></span><span><?php esc_html_e('Prices in AUD', 'ozkamagra'); ?></span></div></div>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="<?php echo esc_url(home_url('/')); ?>"><span class="logo-mark"><?php echo esc_html($oz_brand); ?></span><?php if ($oz_tagline !== '') : ?><span class="logo-sub"><?php echo esc_html($oz_tagline); ?></span><?php endif; ?></a>
+<style>@media(max-width:960px){.site-header .header-inner{flex-wrap:wrap;gap:10px}.site-header .commerce-nav{display:flex;flex-wrap:wrap;gap:8px 18px;width:100%}.site-header .commerce-nav a{display:inline-flex;align-items:center;min-height:40px}}</style><nav class="nav commerce-nav" aria-label="<?php echo esc_attr__('Primary', 'ozkamagra'); ?>"><a href="<?php echo esc_url(home_url('/#product')); ?>"><?php esc_html_e('Shop', 'ozkamagra'); ?></a><a href="<?php echo esc_url(function_exists('wc_get_page_permalink') ? wc_get_page_permalink('shop') : home_url('/shop/')); ?>"><?php esc_html_e('All products', 'ozkamagra'); ?></a><a href="<?php echo esc_url(home_url('/contact/')); ?>"><?php esc_html_e('Contact', 'ozkamagra'); ?></a><a href="<?php echo esc_url(function_exists('wc_get_cart_url') ? wc_get_cart_url() : home_url('/cart/')); ?>"><?php esc_html_e('Cart', 'ozkamagra'); ?><?php if (function_exists('WC') && WC()->cart) { echo ' (' . esc_html(WC()->cart->get_cart_contents_count()) . ')'; } ?></a></nav>
+</div></header>
+<?php endif; ?>

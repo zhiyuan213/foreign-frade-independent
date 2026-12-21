@@ -1,0 +1,435 @@
+/* Lovegra: hot pink #FF6FCA, black, and white. */
+
+/* Armed after first paint, so a stored theme does not fade in on load. */
+@media (prefers-reduced-motion: no-preference) {
+  html.oz-theme-ready :is(
+    body,
+    .site-header,
+    .mobile-nav,
+    .topbar,
+    .announcement,
+    .order-ticker,
+    .logo::before,
+    .hero,
+    .cta-band,
+    .stat-card,
+    .desire,
+    .btn,
+    .site-footer,
+    .site-footer .footer-brand,
+    #root :is(#product, #how, #faq, #shipping, #about, .product-card, .gallery-main, .pack, .qty, .trust-item, .actions .btn, .faq-item, .pay-offers, .section-title, .product-info h2, .eyebrow),
+    .oz-product-select p,
+    .oz-product-buttons button,
+    .oz-recent-purchase,
+    .oz-community,
+    .oz-community-controls button,
+    .oz-label-controls button,
+    .oz-community-heading h2,
+    .purchase-bar,
+    .purchase-bar button,
+    .contact-icon,
+    .woocommerce :is(#payment, .payment_box, a.button, button.button, input.button),
+    .oz-guide-tabs a,
+    .oz-info,
+    .oz-info-kicker,
+    .oz-info-facts,
+    .oz-info-facts div,
+    .oz-bogo-clock > span,
+    .oz-track,
+    .oz-track .oz-track-button
+  ) {
+    transition-property: background-color, color, border-color, outline-color, box-shadow;
+    transition-duration: .55s;
+    transition-timing-function: ease;
+  }
+}
+
+html[data-oz-product="lovegra"],
+html[data-oz-product="lovegra"] body {
+  --forest: #111111;
+  --forest-mid: #ff6fca;
+  --forest-deep: #000000;
+  --lime: #ff6fca;
+  --lime-hover: #ff8ad5;
+  --lime-dark: #111111;
+  --cream: #ffffff;
+  --ink: #111111;
+  --muted: #222222;
+  --line: #111111;
+  --ok: #111111;
+  --shadow: 0 12px 36px #11111114;
+  background: #ffffff;
+  color: #111111;
+}
+
+html[data-oz-product="lovegra"] #root {
+  --ka-paper: #ffffff;
+  --ka-sage: #ffffff;
+  --ka-sand: #ffffff;
+  --pack-detail: #111111;
+}
+
+html[data-oz-product="lovegra"] :is(.site-header, .mobile-nav, .toast, .contact-head, .contact-thread .mine) {
+  background: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] .site-header :is(.nav a, .cart-btn, .menu-toggle, a) {
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] .site-header .nav a:hover,
+html[data-oz-product="lovegra"] .mobile-nav a:hover { color: #ff6fca; }
+html[data-oz-product="lovegra"] :is(.topbar, .announcement, .order-ticker) {
+  background: #ff6fca;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] .logo::before,
+html[data-oz-product="lovegra"] .site-footer .footer-brand,
+html[data-oz-product="lovegra"] .hero,
+html[data-oz-product="lovegra"] .cta-band,
+html[data-oz-product="lovegra"] .stat-card,
+html[data-oz-product="lovegra"] .desire {
+  background-color: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] .hero {
+  background-image: none;
+  border-bottom: 4px solid #ff6fca;
+}
+html[data-oz-product="lovegra"] :is(.hero-kicker, .nav a.xlink) { color: #ff6fca; }
+html[data-oz-product="lovegra"] .hero-kicker,
+html[data-oz-product="super"] .hero-kicker { color: #ffffff; letter-spacing: .04em; }
+html[data-oz-product="super"] .hero .btn-lime {
+  background: #f4eadc;
+  color: #24170f;
+  border-color: #f4eadc;
+}
+html[data-oz-product="super"] .hero .btn-lime:hover { background: #ffffff; color: #24170f; }
+html[data-oz-product="lovegra"] .hero-checks .check,
+html[data-oz-product="lovegra"] .btn-lime {
+  background: #ff6fca;
+  color: #111111;
+  border-color: #ff6fca;
+}
+html[data-oz-product="lovegra"] .btn-lime:hover { background: #ffffff; color: #111111; }
+
+html[data-oz-product="lovegra"] :is(.product, .section-muted, .oz-community, .oz-label-dialog, .site-footer) {
+  background: #ffffff;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] #root :is(#product, #how, #faq, #shipping, #about) { background: #ffffff; }
+html[data-oz-product="lovegra"] #root .gallery-main,
+html[data-oz-product="lovegra"] #root .product-card { background: #ffffff; }
+html[data-oz-product="lovegra"] #root .pack {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #111111;
+}
+html[data-oz-product="lovegra"] #root .pack:not(.selected):hover {
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px #ff6fca;
+}
+html[data-oz-product="lovegra"] #root .pack.selected {
+  background: #ff6fca;
+  color: #111111;
+  border-color: #111111;
+  --pack-detail: #111111;
+}
+html[data-oz-product="lovegra"] #root .pack .pack-badge,
+html[data-oz-product="lovegra"] #root .pack.selected .pack-badge { color: #111111; }
+html[data-oz-product="lovegra"] #root .pack.selected .pack-shipping-badge {
+  background: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] #root .pack:focus-visible { outline-color: #ff6fca; }
+html[data-oz-product="lovegra"] #root :is(.qty, .trust-item, .actions .btn-dark) {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #111111;
+}
+html[data-oz-product="lovegra"] #root .actions .btn-ghost,
+html[data-oz-product="lovegra"] .purchase-bar button,
+html[data-oz-product="lovegra"] .woocommerce :is(a, button, input).button,
+html[data-oz-product="lovegra"] .btn-dark {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
+html[data-oz-product="lovegra"] #root .actions .btn-ghost:hover,
+html[data-oz-product="lovegra"] .woocommerce :is(a, button, input).button:hover,
+html[data-oz-product="lovegra"] .purchase-bar button:hover {
+  background: #ff6fca;
+  color: #111111;
+  border-color: #111111;
+}
+html[data-oz-product="lovegra"] .purchase-bar:not([hidden]) {
+  background: #ffffff;
+  border-top: 1px solid #111111;
+  box-shadow: none;
+}
+html[data-oz-product="lovegra"] .purchase-bar strong { color: #111111; }
+html[data-oz-product="lovegra"] .purchase-bar small { color: #111111; }
+html[data-oz-product="lovegra"] #root .faq-item[open] { background: #ffffff; border-color: #111111; }
+html[data-oz-product="lovegra"] #root :is(
+  #how .how-use-list,
+  #how .section-lead,
+  #how .step p,
+  #support .review p,
+  #shipping .ship-copy p,
+  #shipping .ship-extra,
+  #about .section-lead,
+  #faq .faq-item p,
+  #faq .section-lead
+) { color: #111111; }
+html[data-oz-product="lovegra"] #root :is(#how, #support, #shipping, #about, #faq) .eyebrow { color: #ff6fca; }
+html[data-oz-product="lovegra"] #shipping .flavour-list li {
+  background: #ffffff;
+  border: 1px solid #111111;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] :is(
+  .oz-community-heading h2,
+  .oz-community-card figcaption strong,
+  .oz-label-heading h2,
+  .section-title,
+  .product-info h2
+) { color: #111111; }
+html[data-oz-product="lovegra"] :is(.oz-community-controls button, .oz-label-controls button) {
+  background: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] #root .oz-community-quote { color: #111111; }
+html[data-oz-product="lovegra"] .oz-recent-purchase {
+  background: #ff6fca;
+  color: #111111;
+}
+
+html[data-oz-product="lovegra"] .oz-product-select p { color: #111111; }
+html[data-oz-product="lovegra"] .oz-product-buttons button {
+  background: #ffffff;
+  color: #111111;
+  border-color: #111111;
+}
+html[data-oz-product="lovegra"] .oz-product-buttons button.is-active {
+  border-color: #111111;
+  background: #ff6fca;
+  box-shadow: none;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] .oz-product-buttons button:focus-visible { outline-color: #111111; }
+
+html[data-oz-product="lovegra"] :is(.contact-icon.wa, .contact-icon.mail, .contact-icons .dock-top) {
+  background-color: #111111;
+}
+html[data-oz-product="lovegra"] .contact-icon.chat { background-color: #ff6fca; }
+html[data-oz-product="lovegra"] .site-footer .logo-sub,
+html[data-oz-product="lovegra"] .site-footer a:hover { color: #ff6fca; }
+html[data-oz-product="lovegra"] :focus-visible { outline-color: #ff6fca; }
+
+html[data-oz-product="lovegra"] .woocommerce #payment { background: #ffffff; border: 1px solid #111111; }
+html[data-oz-product="lovegra"] .woocommerce #payment .payment_box { background: #ff6fca; color: #111111; }
+html[data-oz-product="lovegra"] .woocommerce-checkout .sk-co-qty { background: #111111; }
+html[data-oz-product="lovegra"] #root .topbar:has(.oz-bogo-banner),
+html[data-oz-product="lovegra"] .topbar:has(.oz-bogo-banner) {
+  background: #ff6fca;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] .oz-bogo-clock > span {
+  background: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] .oz-bogo-clock small { color: #ffffff; }
+html[data-oz-product="lovegra"] .oz-bogo-clock > span + span::before { color: #111111; }
+html[data-oz-product="lovegra"] #root .topbar:has(.oz-bogo-banner) a,
+html[data-oz-product="lovegra"] .topbar a { color: #111111; }
+
+html[data-oz-product="lovegra"] .oz-info { color: #111111; }
+html[data-oz-product="lovegra"] .oz-info a { color: #111111; }
+html[data-oz-product="lovegra"] .oz-info-kicker { color: #ff6fca; }
+html[data-oz-product="lovegra"] .oz-info a { text-decoration-color: #ff6fca; }
+html[data-oz-product="lovegra"] .oz-guide-tabs a {
+  border-color: #111111;
+  background: #ffffff;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] .oz-guide-tabs a[aria-current="page"] {
+  background: #ff6fca;
+  border-color: #111111;
+  color: #111111;
+}
+html[data-oz-product="lovegra"] :is(.oz-info-facts div, .oz-info-photo, .oz-info-external-reviews, .oz-info-review-list article) {
+  background: #ffffff;
+  border-color: #111111;
+}
+html[data-oz-product="lovegra"] .oz-info-facts { background: #ffffff; }
+html[data-oz-product="lovegra"] .oz-review-controls button,
+html[data-oz-product="lovegra"] .oz-review-controls button:hover {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+html[data-oz-product="lovegra"] .oz-info-review-list article strong { color: #111111; }
+html[data-oz-product="lovegra"] .oz-info-floating-action {
+  background: #ffffff;
+  border-top: 1px solid #111111;
+}
+html[data-oz-product="lovegra"] a.oz-info-cta {
+  background: #111111;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+html[data-oz-product="lovegra"] .oz-track { color: #111111; }
+html[data-oz-product="lovegra"] .oz-track .oz-track-button { background: #111111; color: #ffffff; }
+html[data-oz-product="lovegra"] .oz-track .oz-track-button:hover { background: #ff6fca; color: #111111; }
+html[data-oz-product="lovegra"] .oz-track :is(.oz-track-heading a, .oz-track-alternatives a, .oz-track-alternatives button) {
+  color: #111111;
+}
+
+@media (max-width: 600px) {
+  html[data-oz-product="lovegra"] #root #product,
+  html[data-oz-product="lovegra"] #root #product .product-card { background-color: #ffffff; }
+}
+
+/* Refined Lovegra presentation: softer surfaces and clearer selection states. */
+html[data-oz-product="lovegra"] {
+  --lovegra-rose: #b83270;
+  --lovegra-blush: #fcecf3;
+  --lovegra-border: #e8cbd8;
+  --lovegra-ink: #31212a;
+}
+html[data-oz-product="lovegra"] #root :is(.oz-product-buttons button, .pack) {
+  border-color: var(--lovegra-border);
+  border-radius: 10px;
+}
+html[data-oz-product="lovegra"] #root .oz-product-buttons button {
+  background: #fff;
+  color: var(--lovegra-ink);
+}
+html[data-oz-product="lovegra"] #root .oz-product-buttons button.is-active {
+  background: var(--lovegra-blush);
+  border-color: var(--lovegra-rose);
+  box-shadow: inset 0 0 0 1px var(--lovegra-rose);
+}
+html[data-oz-product="lovegra"] #root .pack {
+  background: #fffafb;
+  color: var(--lovegra-ink);
+}
+html[data-oz-product="lovegra"] #root .pack.selected {
+  background: var(--lovegra-blush);
+  border-color: var(--lovegra-rose);
+  box-shadow: inset 0 0 0 1px var(--lovegra-rose);
+  --pack-detail: #49333e;
+}
+html[data-oz-product="lovegra"] #root .pack:not(.selected):hover {
+  background: #fff4f8;
+  box-shadow: inset 0 0 0 1px var(--lovegra-border);
+}
+html[data-oz-product="lovegra"] #root .oz-recent-purchase {
+  background: #fcecf3;
+  color: #49333e;
+  border: 1px solid #f1d8e3;
+}
+html[data-oz-product="lovegra"] #root :is(.oz-product-buttons button, .pack):focus-visible {
+  outline: 3px solid #a92865;
+  outline-offset: 3px;
+}
+html[data-oz-product="lovegra"] :is(.oz-info-kicker, #root :is(#how, #support, #shipping, #about, #faq) .eyebrow) {
+  color: #a3265f;
+}
+html[data-oz-product="lovegra"] .oz-guide-tabs a {
+  border-color: var(--lovegra-border);
+}
+html[data-oz-product="lovegra"] .oz-guide-tabs a[aria-current="page"] {
+  background: var(--lovegra-blush);
+  border-color: var(--lovegra-rose);
+  box-shadow: inset 0 0 0 1px var(--lovegra-rose);
+}
+@media (max-width: 600px) {
+  html[data-oz-product="lovegra"] #root .oz-product-buttons button { border-radius: 8px; }
+  html[data-oz-product="lovegra"] #root .pack { border-radius: 8px; }
+}
+
+/* Keep geometry identical when the selected product changes. */
+html[data-oz-product="lovegra"] #root :is(.pack, .qty, .trust-item, .actions .btn-dark, .oz-recent-purchase) { border: 0; }
+html[data-oz-product="lovegra"] #root .pack { border-radius: 12px; }
+html[data-oz-product="lovegra"] #root .oz-product-buttons button { border-radius: 8px; }
+html[data-oz-product="lovegra"] .hero { border-bottom: 0; }
+@media (max-width: 600px) {
+  html[data-oz-product="lovegra"] #root .pack { border-radius: 5px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.oz-theme-ready :is(#root .pack, #root .qty, #root .trust-item, #root .oz-product-buttons button, #root .oz-recent-purchase) { transition-duration: .18s; }
+}
+
+/* Layered rose surfaces for the Lovegra storefront. */
+html[data-oz-product="lovegra"] #root {
+  --ka-sage: #f8eaf0;
+  --ka-sand: #f6eef1;
+  --ka-paper: #fffdfd;
+}
+html[data-oz-product="lovegra"] #root #product { background: #f8eef2; }
+html[data-oz-product="lovegra"] #root #product .product-card { background: #fffdfd; }
+html[data-oz-product="lovegra"] #root :is(#how, #faq, .oz-community) { background: #f8eef2; }
+html[data-oz-product="lovegra"] #root :is(#shipping, #about, #support) { background: #f6e9ef; }
+html[data-oz-product="lovegra"] #root :is(.qty, .trust-item, .actions .btn-dark, .purchase-details, .pay-offers) {
+  background: #f7e9ef;
+  color: #31212a;
+}
+html[data-oz-product="lovegra"] #root .actions .btn-dark:hover { background: #efd6e1; }
+html[data-oz-product="lovegra"] #root :is(.step, .benefit, .ship-card, .review, .faq-item, .oz-community-card) { background: #fffafb; }
+html[data-oz-product="lovegra"] #root .faq-item[open] { background: #f4dfe9; }
+@media (max-width: 600px) {
+  html[data-oz-product="lovegra"] #root #product { background: #f8eef2; }
+  html[data-oz-product="lovegra"] #root #product .product-card { background: #fffdfd; }
+}
+
+/* White outer backdrop above customer reviews. */
+html[data-oz-product="lovegra"] #root #product { background: #fff; }
+@media (max-width: 600px) {
+  html[data-oz-product="lovegra"] #root #product { background: #fff; }
+}
+
+/* Super Kamagra: orange accents and warm, softly layered neutrals. */
+html[data-oz-product="super"], html[data-oz-product="super"] body {
+  --forest: #38251c; --forest-mid: #b84e08; --forest-deep: #251b16;
+  --lime: #e87819; --lime-hover: #f5963f; --lime-dark: #38251c;
+  --ink: #30241d; --muted: #665148; --line: #e6d3c4;
+}
+html[data-oz-product="super"] #root { --ka-paper: #fffdfb; --ka-sage: #f9eee4; --ka-sand: #f8f1eb; }
+html[data-oz-product="super"] :is(.site-header, .mobile-nav, .contact-head) { background: #30221b; color: #fff; }
+html[data-oz-product="super"] :is(.topbar, .announcement, .order-ticker) { background: #e97b21; color: #24170f; }
+html[data-oz-product="super"] #root #product { background: #fff; }
+html[data-oz-product="super"] #root #product .product-card { background: #fffdfb; }
+html[data-oz-product="super"] #root :is(#how, #faq, .oz-community) { background: #faf1e9; }
+html[data-oz-product="super"] #root :is(#shipping, #about, #support) { background: #f7eadd; }
+html[data-oz-product="super"] #root :is(.qty, .trust-item, .actions .btn-dark, .purchase-details, .pay-offers, .oz-recent-purchase) { background: #fae9d8; color: #38251c; }
+html[data-oz-product="super"] #root .oz-product-buttons button { color: #38251c; border-color: #e9c7ac; }
+html[data-oz-product="super"] #root .oz-product-buttons button.is-active { background: #fff0df; border-color: #bd560d; box-shadow: inset 0 0 0 1px #bd560d; }
+html[data-oz-product="super"] #root .pack { background: #fff7ef; color: #38251c; }
+html[data-oz-product="super"] #root .pack.selected { background: #ffead4; color: #38251c; --pack-detail: #694333; box-shadow: inset 0 0 0 1px #bd560d; }
+html[data-oz-product="super"] #root :is(.actions .btn-ghost) { background: #a74309; color: #fff; }
+html[data-oz-product="super"] #root :is(.step, .benefit, .ship-card, .review, .faq-item, .oz-community-card) { background: #fffdfb; }
+html[data-oz-product="super"] #root :is(.eyebrow, .oz-info-kicker) { color: #a74309; }
+html[data-oz-product="super"] .oz-guide-tabs a[aria-current="page"] { background: #ffead4; border-color: #bd560d; color: #38251c; }
+html[data-oz-product="super"] :focus-visible { outline-color: #a74309; }
+html[data-oz-product="super"] .logo::before { background-color: #30221b; }
+html[data-oz-product="super"] #root .pack.selected .pack-badge { color: #7a330b; }
+html[data-oz-product="super"] #root .stock { color: #85400d; }
+
+/* Floating actions follow the selected product's palette. */
+html[data-oz-product="super"] :is(.contact-icon.wa, .contact-icon.mail, .contact-icons .hero-sound, .contact-icons .dock-top, .dock-foldable .dock-toggle) { background-color: #91400f; color: #fff; }
+html[data-oz-product="super"] .contact-icon.chat { background-color: #f5cfaa; }
+html[data-oz-product="lovegra"] :is(.contact-icon.wa, .contact-icon.mail, .contact-icons .hero-sound, .contact-icons .dock-top, .dock-foldable .dock-toggle) { background-color: #9e2e65; color: #fff; }
+html[data-oz-product="lovegra"] .contact-icon.chat { background-color: #f4c9dc; }
+
+/* Match fixed purchase and sound controls to the active product. */
+html[data-oz-product="super"] .purchase-bar:not([hidden]) { background: #fff9f3; border-color: #e9c7ac; }
+html[data-oz-product="super"] .purchase-bar :is(strong, small) { color: #38251c; }
+html[data-oz-product="super"] .purchase-bar button { background: #a74309; color: #fff; }
+html[data-oz-product="lovegra"] .purchase-bar:not([hidden]) { background: #fff9fc; border-color: #e8cbd8; }
+html[data-oz-product="lovegra"] .purchase-bar button { background: #9e2e65; color: #fff; }
+
+/* Keep unselected Lovegra packs distinct against the product background. */
+html[data-oz-product="lovegra"] #root .pack:not(.selected) { background: #faf1f5; }
+html[data-oz-product="lovegra"] #root .pack:not(.selected):hover { background: #f6e8ee; }
+html[data-oz-product="lovegra"] #root .pack.selected { background: #f5dce8; box-shadow: inset 0 0 0 2px #b83270; }

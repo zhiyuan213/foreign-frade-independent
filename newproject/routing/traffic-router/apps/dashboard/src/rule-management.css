@@ -1,0 +1,13 @@
+.editor-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.button.danger { color: #a33a31; background: #fff0ef; }
+.rule-card { min-width: 0; padding: 20px 0; border-bottom: 1px solid #edf1f6; }
+.rule-card.editing { border-left: 3px solid #1d5fd1; padding-left: 12px; }
+.rule-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.rule-heading small { color: #718096; }
+.rule-summary { margin: 10px 0; font-size: .85rem; color: #56739c; overflow-wrap: anywhere; }
+.rule-card summary { cursor: pointer; color: #56739c; font-size: .8rem; }
+.rule-card pre { font-size: .75rem; background: #f4f7fb; padding: 12px; border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 360px; overflow: auto; }
+.delete-confirm { background: #fff7df; border: 1px solid #f0dca5; border-radius: 8px; padding: 12px; margin-top: 14px; font-size: .85rem; }
+.delete-confirm p { margin: 0; }
+.json-editor { display: block; width: 100%; margin-top: 7px; border: 1px solid #d5deeb; border-radius: 7px; padding: 10px; color: #182231; background: white; font: .8rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; resize: vertical; }

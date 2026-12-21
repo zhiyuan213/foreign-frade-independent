@@ -1,0 +1,136 @@
+/* Loaded only on A-store WooCommerce admin screens. */
+#wpbody {
+    --oz-ink: #20392e;
+    --oz-muted: #4c6257;
+    --oz-accent: #24543f;
+    --oz-sage: #e5eee6;
+    --oz-paper: #fff;
+    --oz-edge: #d7e1d8;
+    --oz-radius: 10px;
+    --wp-admin-theme-color: #24543f;
+    --wp-admin-theme-color-darker-10: #193f2e;
+    --wp-admin-theme-color-darker-20: #103423;
+}
+body.wp-admin, #wpcontent { background-color: #f4f5ef; }
+#wpbody .wrap > h1:first-child,
+#wpbody .wrap > h1.wp-heading-inline,
+#wpbody .woocommerce-layout__header-heading {
+    color: var(--oz-ink);
+    font-weight: 650;
+    letter-spacing: -.02em;
+}
+#wpbody .wrap > h1:first-child { margin-block: 8px 12px; }
+#wpbody .wrap > h2 { margin-block: 24px 10px; color: var(--oz-ink); }
+#wpbody .description { color: var(--oz-muted); }
+
+#wpbody :is(.button-primary, .components-button.is-primary):not(:disabled):not([aria-disabled="true"]):not(.disabled):not(.is-destructive) {
+    background: var(--oz-accent);
+    border-color: var(--oz-accent);
+    color: white;
+    border-radius: 6px;
+}
+#wpbody :is(.button-primary, .components-button.is-primary):enabled:hover:not([aria-disabled="true"]):not(.disabled):not(.is-destructive) {
+    background: #193f2e;
+}
+#wpbody :is(input, select, textarea, button, a):focus-visible {
+    outline: 2px solid #347855;
+    outline-offset: 2px;
+}
+
+/* Classic WooCommerce tab navigation and settings. */
+#wpbody .wrap .nav-tab-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 5px;
+    margin-block: 12px;
+    background: var(--oz-sage);
+    border: 0;
+    border-radius: var(--oz-radius);
+}
+#wpbody .nav-tab-wrapper .nav-tab {
+    margin: 0;
+    padding: 6px 12px;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    color: var(--oz-muted);
+}
+#wpbody .nav-tab-wrapper .nav-tab-active {
+    background: var(--oz-paper);
+    color: var(--oz-ink);
+    font-weight: 700;
+}
+#wpbody .form-table {
+    background: var(--oz-paper);
+    border-radius: var(--oz-radius);
+    border-collapse: separate;
+    border-spacing: 0;
+}
+#wpbody .form-table > tbody > tr > :is(th, td) { padding: 14px 16px; }
+#wpbody .form-table th { color: var(--oz-ink); }
+#wpbody :is(.form-table, .wrap > form) :is(input.regular-text, input.large-text, select, textarea) {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+#wpbody .wrap > form:not([id]):not([class]):not(:has(.form-table, .widefat)) {
+    box-sizing: border-box;
+    padding: clamp(16px, 2vw, 24px);
+    background: var(--oz-paper);
+    border-radius: var(--oz-radius);
+}
+#wpbody .wrap > form > .submit:last-child { margin-bottom: 0; }
+
+/* Lists, status reports, order metaboxes and store plugin panels. */
+#wpbody :is(.widefat, .postbox, .woocommerce-report-table, .components-card,
+    .ozpb-panel, .ozpb-sites-panel, .ddll-card) {
+    border-color: var(--oz-edge);
+    border-radius: var(--oz-radius);
+    box-shadow: none;
+}
+#wpbody :is(.widefat, .ddll-table, .woocommerce-table__table) thead :is(th, td),
+#wpbody .postbox-header {
+    background: var(--oz-sage);
+    color: var(--oz-ink);
+}
+#wpbody .striped > tbody > :nth-child(odd) { background: #f7f9f5; }
+#wpbody .woocommerce-layout__header { background: var(--oz-paper); border-bottom-color: var(--oz-edge); }
+#wpbody .woocommerce-layout__main { min-width: 0; }
+#wpbody .woocommerce-table__table { max-width: 100%; overflow-x: auto; }
+#wpbody :is(.ozpb-panel, .ozpb-sites-panel, .ddll-card) { background: var(--oz-paper); }
+#wpbody .wrap > .widefat { margin-block: 12px 20px; }
+
+@media (max-width: 782px) {
+    #wpbody .wrap .nav-tab-wrapper { gap: 2px; }
+    #wpbody .nav-tab-wrapper .nav-tab { padding: 7px 9px; }
+    #wpbody .form-table > tbody > tr > th { padding: 12px 12px 4px; }
+    #wpbody .form-table > tbody > tr > td { padding: 4px 12px 14px; }
+    #wpbody .form-table .select2-container { max-width: 100%; }
+    #wpbody .wrap > table.widefat:not(.wp-list-table) {
+        display: block;
+        overflow-x: auto;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* Third-party Woo pages expose their own headings and toolbar groups. */
+#wpbody :is(.ozpb-page-heading, .ozpb-sites-heading, .ddll-mast, .ozpb-toolbar) {
+    padding: clamp(14px, 2vw, 22px);
+    border: 0;
+    border-radius: var(--oz-radius);
+    background: var(--oz-sage);
+    color: var(--oz-ink);
+}
+#wpbody :is(.ozpb-toolbar, .ozpb-sites-heading, .ozpb-page-heading) {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+}
+#wpbody :is(.ozpb-settings, .ozpb-table-scroll) {
+    border-color: var(--oz-edge);
+    border-radius: var(--oz-radius);
+}
+#wpbody :is(.ozpb-toolbar, .ozpb-sites-heading, .ddll-mast) h1 { color: var(--oz-ink); }
+#wpbody .wc_status_table .description,
+#wpbody .ozpb-table-scroll td { overflow-wrap: anywhere; }

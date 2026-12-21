@@ -1,0 +1,20 @@
+#about { background: #ffffff; }
+#about .two-col { align-items: center; gap: clamp(24px, 4vw, 64px); }
+#about .flavour-list { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin-block: 22px 0; }
+#about .flavour-list li { display: grid; justify-items: center; align-content: start; gap: 7px; padding: 0; border: 0; background: transparent; font-size: 14px; line-height: 1.2; text-align: center; }
+#about .flavour-icon { display: block; box-sizing: border-box; width: min(100%, 76px); aspect-ratio: 1; border: 1px solid #eff1ef; border-radius: 50%; background: white url("./flavour-photos-927033b487.webp") no-repeat; background-size: 300% 300%; }
+#about .flavour-strawberry { background-position: 0% 0%; }
+#about .flavour-banana { background-position: 50% 0%; }
+#about .flavour-orange { background-position: 100% 0%; }
+#about .flavour-pineapple { background-position: 0% 50%; }
+#about .flavour-chocolate { background-position: 50% 50%; }
+#about .flavour-vanilla { background-position: 100% 50%; }
+#about .flavour-butterscotch { background-position: 0% 100%; }
+#about .flavour-photo { margin: 0; padding: clamp(18px, 3vw, 38px); border: 1px solid #dce7dc; border-radius: 18px; background: white; }
+#about .flavour-photo img { display: block; width: 100%; height: auto; max-height: 340px; object-fit: contain; }
+@media (min-width: 761px) and (max-width: 1100px) { #about .flavour-list { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 15px; } }
+@media (max-width: 760px) {
+  #about .two-col { display: grid; grid-template-columns: minmax(0, 1fr); }
+  #about .flavour-list { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 16px; }
+  #about .flavour-photo img { max-height: 270px; }
+}

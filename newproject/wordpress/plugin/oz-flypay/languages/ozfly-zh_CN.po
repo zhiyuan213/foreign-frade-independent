@@ -1,0 +1,98 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: zh_CN\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "FlyPay did not return a valid checkout address. Please try again later."
+msgstr "FlyPay 未返回有效的收银台地址，请稍后重试。"
+
+msgid "FlyPay is currently unavailable. Please contact the store."
+msgstr "B 站 FlyPay 商户尚未就绪。"
+
+msgid "FlyPay payment configuration does not match live mode. Please contact the store."
+msgstr "跨站支付为 Live 模式但 B 站 FlyPay 仍为 TEST。"
+
+msgid "FlyPay test checkout. No live payments."
+msgstr "FlyPay 测试收银台，仅用于联调验证。"
+
+msgid "Pay securely with FlyPay."
+msgstr "通过 FlyPay 安全付款。"
+
+msgid "Payment has already started with a different billing email. If you have paid, do not pay again. Otherwise, restore the original email before retrying."
+msgstr "此订单已发起付款，账单邮箱与首次提交时不同。已付款请勿再次支付；未付款请恢复原邮箱后重试。"
+
+msgid "Refund synchronisation failed: "
+msgstr "退款同步失败："
+
+msgid "The order reference or payment amount does not match. Please contact the store."
+msgstr "订单关联或支付金额不一致，请人工核对。"
+
+msgid "The order total has changed. Please contact the store before paying again."
+msgstr "已发起支付的订单金额发生变化，请人工核对。"
+
+msgid "The payment address is unavailable. Please try again later."
+msgstr "对端付款地址无效，请稍后重试。"
+
+msgid "The payment confirmation is invalid."
+msgstr "付款回执无效。"
+
+msgid "The payment link is invalid."
+msgstr "付款链接无效。"
+
+msgid "The payment order contains no items."
+msgstr "镜像订单没有商品明细。"
+
+msgid "The payment order no longer exists."
+msgstr "支付订单已被删除。"
+
+msgid "The payment order no longer exists. Please contact the store."
+msgstr "支付订单已被删除，请联系商户。"
+
+msgid "The payment order total does not match."
+msgstr "镜像订单金额保存不一致。"
+
+msgid "The payment recipient has changed. Please contact the store."
+msgstr "收款商户已变更，请联系商户。"
+
+msgid "The payment reference has changed. Please contact the store."
+msgstr "支付关联已变更，请联系商户。"
+
+msgid "The payment source or return link is invalid."
+msgstr "来源或返回凭证无效。"
+
+msgid "The payment status could not be updated."
+msgstr "订单支付状态更新失败。"
+
+msgid "The transaction reference has changed. Please contact the store."
+msgstr "扣款凭证发生变化，请人工核对。"
+
+msgid "This order cannot be paid with the selected payment method."
+msgstr "订单不可支付或支付方式不正确。"
+
+msgid "This order has changed since payment started. Please check the original payment to avoid duplicate charges."
+msgstr "此订单已发起付款且内容有变化。请先核对原支付记录，避免重复扣款。"
+
+msgid "This payment link has expired or the order cannot be paid."
+msgstr "付款链接已过期或订单状态不允许付款。"
+
+msgid "We could not confirm this payment. Please check your order or contact the store before paying again."
+msgstr "暂时无法确认付款。请核对订单或联系商户，请勿重复支付。"
+
+msgid "Payment unavailable"
+msgstr "暂时无法付款"
+
+msgid "Payment link invalid"
+msgstr "付款链接无效"
+
+msgid "Secure checkout"
+msgstr "安全结账"
+
+msgid "The payment session could not be opened. You can go back and try again from your order."
+msgstr "未能打开支付会话。你可以返回上一页，或从订单重新发起支付。"
+
+msgid "Back to previous page"
+msgstr "返回上一页"
+
+msgid "Return to your order"
+msgstr "返回订单"
+
+msgid "If you have already paid, please do not pay again."
+msgstr "如果已经完成付款，请勿重复支付。"

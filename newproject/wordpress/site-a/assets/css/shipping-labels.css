@@ -1,0 +1,44 @@
+.oz-label-gallery{background:#f0f1e9;padding:52px 0;border-block:0}
+.oz-label-gallery[hidden]{display:none}
+#root main>.oz-label-gallery{order:1}
+.oz-label-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:24px}
+.oz-label-heading h2{font:600 clamp(30px,3vw,42px)/1.1 'Barlow Condensed',sans-serif;color:#102a22;margin:12px 0 0}
+.oz-label-heading p{max-width:400px;font-size:17px;color:#606c65;margin:0}
+.oz-label-track{display:flex;overflow-x:auto;gap:16px;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}
+.oz-label-controls{display:flex;justify-content:flex-end;gap:8px;margin-bottom:14px}
+.oz-label-controls button{width:44px;height:44px;border:0;border-radius:50%;background:#dfe5d9;color:#102a22;font-size:24px;cursor:pointer}
+.oz-label-controls button:disabled{opacity:.3;cursor:default}
+.oz-label-controls button:focus-visible{outline:3px solid #786840;outline-offset:3px}
+.oz-label-card{flex:0 0 calc((100% - 64px)/5);min-width:0;scroll-snap-align:start;padding:0;background:#fffefa;border:0;border-radius:7px;overflow:hidden;text-align:left;cursor:zoom-in;color:#23382f}
+.oz-label-card img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;display:block}
+.oz-label-card>span{display:flex;justify-content:space-between;padding:12px 16px;font:500 17px 'Barlow Condensed',sans-serif}
+.oz-label-card:focus-visible,.oz-label-track:focus-visible{outline:3px solid #786840;outline-offset:3px}
+.oz-label-hint{font-size:14px;color:#606c65;margin:18px 0 0}
+.oz-label-dialog{border:0;border-radius:8px;padding:44px 12px 12px;background:#f7f5f0;width:min(90vw,760px);max-height:92dvh}
+.oz-label-dialog::backdrop{background:#061b15cc}
+.oz-label-dialog img{width:100%;height:auto;max-height:calc(92dvh - 70px);object-fit:contain}
+.oz-label-close{position:absolute;right:8px;top:2px;width:44px;height:40px;font-size:30px;color:#102a22;background:transparent;border:0;cursor:pointer}
+@media (max-width: 600px) {
+  .oz-label-gallery { padding-block: 32px; background: var(--ka-sand, #f2efe7); }
+  .oz-label-heading { display: block; margin-bottom: 12px; }
+  .oz-label-heading .eyebrow {
+    padding: 0; border: 0; background: transparent;
+    color: #476553; letter-spacing: .09em;
+  }
+  .oz-label-heading h2 { font-size: 32px; margin-top: 6px; }
+  .oz-label-heading p { font-size: 16px; line-height: 1.5; margin-top: 8px; color: #42584b; }
+  .oz-label-controls { display: none; }
+  .oz-label-track { gap: 12px; padding: 0; scrollbar-width: none; }
+  .oz-label-track::-webkit-scrollbar { display: none; }
+  .oz-label-card { flex-basis: 80%; border-radius: 12px; background: var(--ka-paper); }
+  .oz-label-card:focus-visible { outline-offset: -3px; }
+  .oz-label-card img { max-height: 360px; margin-inline: auto; }
+  .oz-label-card > span {
+    align-items: center; padding: 10px 18px; font-size: 16px;
+    background: var(--ka-sage); color: var(--forest);
+  }
+  .oz-label-hint { font-size: 13px; color: #43584b; margin-top: 10px; }
+  .oz-label-dialog { width: 94vw; }
+}
+
+@media(min-width:601px) and (max-width:1000px){.oz-label-card{flex-basis:calc((100% - 32px)/3)}}

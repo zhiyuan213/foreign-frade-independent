@@ -1,0 +1,39 @@
+.wrap.ddll-console{--ink:#202421;--muted:#61656a;--rule:#e2e3e5;--red:#a33723;max-width:1080px;margin:24px 24px 48px 0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.ddll-console *{box-sizing:border-box}
+.ddll-mast{display:flex;align-items:center;gap:16px;padding:6px 0 24px;margin-bottom:20px;border-bottom:1px solid #d7d9db}
+.ddll-mast img{border-radius:13px}
+.ddll-console h1,.ddll-console h2{margin:0;padding:0;color:var(--ink);font-weight:650}
+.ddll-console h1{font-size:29px;line-height:1.25}
+.ddll-console h2{font-size:19px;line-height:1.4}
+.ddll-console p{color:var(--muted);font-size:14px;line-height:1.65;margin:8px 0 16px}
+.ddll-mast p{margin:3px 0 0}
+.ddll-connection{margin-left:auto;display:inline-flex;align-items:center;gap:7px;padding:5px 12px;background:white;border:1px solid var(--rule);border-radius:20px;font-size:13px;white-space:nowrap}
+.ddll-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px}
+.ddll-card{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:24px;min-width:0}
+.ddll-console .ddll-hint{font-size:13px;margin:12px 0 16px}
+.ddll-options{display:grid;border-top:1px solid var(--rule)}
+.ddll-option{display:flex;align-items:center;justify-content:space-between;min-height:43px;padding:0 2px;border-bottom:1px solid var(--rule);font-size:14px;font-weight:550;cursor:pointer}
+.ddll-option input[type=checkbox]{appearance:none;-webkit-appearance:none;width:36px;height:22px;border:1px solid #888e91;border-radius:16px;background:#f1f2f3;box-shadow:none;margin:0;position:relative}
+.ddll-option input[type=checkbox]:before{content:"";display:block;margin:0;width:14px;height:14px;background:#6a7174;border-radius:50%;position:absolute;top:3px;left:3px}
+.ddll-option input[type=checkbox]:checked{background:var(--red);border-color:var(--red)}
+.ddll-option input[type=checkbox]:checked:before{content:"";background:white;left:17px}
+.ddll-console .button{display:inline-flex;align-items:center;justify-content:center;min-height:36px;border-radius:7px;padding:0 14px;margin:0;background:white;border:1px solid #c6c9cc;color:#303536;box-shadow:none;font-size:13px;text-decoration:none}
+.ddll-console .button:hover{border-color:#71777b;background:#f7f7f7}
+.ddll-console .button-primary{background:#252b29;border-color:#252b29;color:white}
+.ddll-console .button-primary:hover{background:#404642;color:white}
+.ddll-console :focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.ddll-console [hidden],.ddll-console p:empty{display:none}
+.ddll-pair-card{border-top:3px solid var(--red)}
+.ddll-pair-card #ddll-qr{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;padding:8px}
+.ddll-records{margin-top:16px}
+.ddll-section-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ddll-scroll{overflow-x:auto;margin-top:16px}
+.ddll-table{width:100%;border-collapse:collapse;text-align:left;font-size:13px;line-height:1.5;font-variant-numeric:tabular-nums}
+.ddll-table th,.ddll-table td{padding:12px 10px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.ddll-table th{font-weight:500;background:#f6f7f7;color:#565d5f;white-space:nowrap}
+.ddll-table tbody tr:last-child td{border-bottom:0}
+.ddll-table td{overflow-wrap:anywhere}
+.ddll-table .ddll-empty{text-align:center;padding:28px 10px;color:var(--muted)}
+.ddll-enroll{max-width:600px}
+@media(max-width:850px){.ddll-grid{grid-template-columns:1fr}.ddll-card{padding:18px}.wrap.ddll-console{margin-right:12px}}
+@media(max-width:600px){.ddll-mast{gap:10px}.ddll-console h1{font-size:24px}.ddll-mast img{width:42px;height:42px}.ddll-records:last-of-type table{min-width:580px}.ddll-console .button{min-height:42px}}

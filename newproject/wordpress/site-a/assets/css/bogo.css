@@ -1,0 +1,72 @@
+#root .topbar:has(.oz-bogo-banner) { background: #091d17; color: #f5f1e8; padding: 6px 10px; }
+#root .topbar:has(.oz-bogo-banner) .topbar-inner { display: none; }
+.oz-bogo-banner { display: flex; align-items: center; justify-content: center; gap: clamp(8px,3vw,30px); text-align: center; }
+.oz-bogo-banner strong { color: inherit; font-size: clamp(17px,3vw,26px); line-height: 1.05; }
+.oz-bogo-clock { display: flex; align-items: center; gap: 7px; }
+.oz-bogo-clock > span { position: relative; display: grid; min-width: 35px; padding: 3px 5px; background: #203c32; color: #e3d3af; border-radius: 4px; line-height: 1; }
+.oz-bogo-clock > span + span::before { content: ':'; position: absolute; left: -6px; top: 6px; color: #c5b58b; }
+.oz-bogo-clock b { font-variant-numeric: tabular-nums; font-size: 21px; }
+.oz-bogo-clock small { color: #f5f1e8; font-size: 10px; }
+
+/* Campaign dialog */
+html:has(.oz-bogo-dialog[open]) { overflow: hidden; }
+.oz-bogo-dialog {
+    box-sizing: border-box;
+    width: min(400px, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #243b49;
+    overflow: auto;
+    border-radius: 18px;
+}
+.oz-bogo-dialog::backdrop { background: rgb(24 38 49 / 48%); }
+.oz-bogo-card {
+    position: relative;
+    padding: 12px clamp(18px, 5vw, 32px) 15px;
+    isolation: isolate;
+    text-align: center;
+}
+.oz-bogo-card::before {
+    content: ""; position: absolute; inset: 20% 0 0; z-index: -1;
+    background: #e4f5fd; border-radius: 18px;
+}
+.oz-bogo-card .oz-bogo-image {
+    display: block;
+    width: min(91%, 275px);
+    height: clamp(105px, 29dvh, 238px);
+    margin: 0 auto 9px;
+    object-fit: contain;
+}
+.oz-bogo-card h2 { margin: 0; color: #1686bb; font-family: "DM Sans", sans-serif !important; font-weight: 800; font-size: clamp(26px, 6.6vw, 34px); line-height: 1.08; }
+.oz-bogo-card p { margin: 8px 0 20px; color: #405563; font-size: 18px; line-height: 1.35; }
+.oz-bogo-card .oz-bogo-close {
+    position: absolute; right: 4px; top: 4px;
+    display: grid; place-items: center; width: 48px; height: 48px;
+    border: 1px solid #d6ebf4; border-radius: 50%; background: #fff;
+    color: #243b49; font-size: 0; padding: 0;
+}
+.oz-bogo-card .oz-bogo-close::before,
+.oz-bogo-card .oz-bogo-close::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: 50%;
+    width: 24px; height: 2.5px;
+    border-radius: 2px;
+    background: currentColor;
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+.oz-bogo-card .oz-bogo-close::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+.oz-bogo-card .oz-bogo-shop {
+    display: block; border-radius: 999px; padding: 13px;
+    background: #087db3; color: #fff; font-size: 20px; font-weight: 700;
+}
+.oz-bogo-card .oz-bogo-dismiss { min-height: 44px; color: #405563; font-size: 16px; text-decoration: underline; }
+.oz-bogo-card :focus-visible { outline: 2px solid #175b7b; outline-offset: -3px; }
+
+.oz-bogo-card .oz-bogo-shop:hover { background: #076c9a; }
+.oz-bogo-card .oz-bogo-shop:focus-visible { outline-color: #fff; }
